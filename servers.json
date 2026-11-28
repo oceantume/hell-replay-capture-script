@@ -238,8 +238,7 @@
   {
     "name": "[GER] Sandkasten der 106. Panzerbrigade | discord.gg/106hll",
     "addr": "176.57.171.140",
-    "port": 28400,
-    "removed": 1795850898
+    "port": 28400
   },
   {
     "name": "VT1",
@@ -285,12 +284,6 @@
     "name": "BAKER SIX | UK Warfare | New Players Welcome",
     "addr": "185.216.144.75",
     "port": 8530
-  },
-  {
-    "name": "UK | ENG - NEW PLAYER FRIENDLY - WARFARE",
-    "addr": "185.216.144.75",
-    "port": 9075,
-    "removed": 1795273263
   },
   {
     "name": "[RUS] EG Русский CEPBEP|Russian[LVL10+] | eghll.ru",
@@ -464,12 +457,6 @@
     "port": 7787
   },
   {
-    "name": "HLL ITA COMMUNITY ★ VOTEMAP | EU/ENG | discord.gg/Y3CFfYn",
-    "addr": "208.115.206.34",
-    "port": 7827,
-    "removed": 1795273263
-  },
-  {
     "name": "[DD] Devil Dogs Europe #1 | DDclan.org",
     "addr": "208.115.206.37",
     "port": 7777
@@ -477,7 +464,8 @@
   {
     "name": "OKT¹︱Wir rekrutieren!︱ENG/GER︱#Qonzer",
     "addr": "208.115.206.37",
-    "port": 7787
+    "port": 7787,
+    "removed": 1795895558
   },
   {
     "name": "Polski Serwer | PL ※ ENG | DGM | Polski/Polish Server | New P",
@@ -637,7 +625,8 @@
   {
     "name": "Syndicate|LVL 50+|Competitive Public Server",
     "addr": "40.27.42.8",
-    "port": 7777
+    "port": 7777,
+    "removed": 1795895558
   },
   {
     "name": "Tonkies Offensive | 24/7 Offensive Only US West",
@@ -717,7 +706,8 @@
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500
+    "port": 28500,
+    "removed": 1795895558
   },
   {
     "name": "QA Testing - US East #09",
@@ -727,7 +717,8 @@
   {
     "name": "HLL Official - US East #01",
     "addr": "45.137.247.33",
-    "port": 28700
+    "port": 28700,
+    "removed": 1795895558
   },
   {
     "name": "HLL Official - US East #02",
@@ -742,8 +733,7 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600,
-    "removed": 1795813227
+    "port": 28600
   },
   {
     "name": "#1 ☆ UKLL | UK Let Loose | discord.gg/ukll ☆",
@@ -859,6 +849,11 @@
   {
     "name": "[TAW] THE ART OF WARFARE | US East | DISCORD.GG/TAWHLL",
     "addr": "64.31.28.82",
+    "port": 7787
+  },
+  {
+    "name": "OKT¹︱Wir rekrutieren!︱ENG/GER︱#Qonzer",
+    "addr": "64.31.29.67",
     "port": 7787
   },
   {
@@ -1050,13 +1045,13 @@
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300,
-    "removed": 1795813227
+    "port": 28300
   },
   {
     "name": "HLL Official - Asia #04",
     "addr": "83.223.197.89",
-    "port": 28200
+    "port": 28200,
+    "removed": 1795895558
   },
   {
     "name": "HLL Official - Asia #03",
@@ -1107,12 +1102,6 @@
     "name": "BUTTON BOYS PODCAST SERVER",
     "addr": "85.208.197.77",
     "port": 7777
-  },
-  {
-    "name": "Codsacks_g_portal (nyc)",
-    "addr": "89.117.72.86",
-    "port": 28500,
-    "removed": 1795273263
   },
   {
     "name": "{serverName}",
