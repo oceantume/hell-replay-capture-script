@@ -42,7 +42,8 @@
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | HLL",
     "addr": "135.181.165.173",
-    "port": 8982
+    "port": 8982,
+    "removed": 1795983615
   },
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | Private&E",
@@ -82,7 +83,8 @@
   {
     "name": "[MAIN] QA Testing - EU #05",
     "addr": "149.102.158.161",
-    "port": 28300
+    "port": 28300,
+    "removed": 1795983615
   },
   {
     "name": "A Qonzer Server Is Born!",
@@ -208,7 +210,8 @@
   {
     "name": "DevQA - EU #02",
     "addr": "176.57.169.108",
-    "port": 28200
+    "port": 28200,
+    "removed": 1795983615
   },
   {
     "name": "QA Testing - EU #04",
@@ -238,8 +241,7 @@
   {
     "name": "[GER] Sandkasten der 106. Panzerbrigade | discord.gg/106hll",
     "addr": "176.57.171.140",
-    "port": 28400,
-    "removed": 1795935602
+    "port": 28400
   },
   {
     "name": "VT1",
@@ -297,7 +299,7 @@
     "port": 11255
   },
   {
-    "name": "[FD] - Русский Сервер | [RUS]",
+    "name": "[FD] - Event Server | [RUS]",
     "addr": "185.70.107.12",
     "port": 8530
   },
@@ -687,7 +689,8 @@
   {
     "name": "Pathfinders | Event Server",
     "addr": "40.27.45.15",
-    "port": 7777
+    "port": 7777,
+    "removed": 1795983615
   },
   {
     "name": "[SiR] Gaming - All Skirmish, All the Time!",
@@ -702,13 +705,13 @@
   {
     "name": "HLL Official - US West #02",
     "addr": "45.137.246.13",
-    "port": 28400
+    "port": 28400,
+    "removed": 1795983615
   },
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500,
-    "removed": 1795895558
+    "port": 28500
   },
   {
     "name": "QA Testing - US East #09",
@@ -718,8 +721,7 @@
   {
     "name": "HLL Official - US East #01",
     "addr": "45.137.247.33",
-    "port": 28700,
-    "removed": 1795895558
+    "port": 28700
   },
   {
     "name": "HLL Official - US East #02",
@@ -938,6 +940,11 @@
     "port": 8530
   },
   {
+    "name": "[GER] Fliesentisch-Besitzer Fliese #1 | BFTB",
+    "addr": "65.21.46.146",
+    "port": 9075
+  },
+  {
     "name": "[13SNC]'s Rejects US East",
     "addr": "67.217.48.14",
     "port": 8530
@@ -986,7 +993,8 @@
   {
     "name": "hll Server",
     "addr": "78.111.102.94",
-    "port": 7827
+    "port": 7827,
+    "removed": 1795983615
   },
   {
     "name": "Marram.com.br - dsc.gg/marram - Brasil",
@@ -1052,8 +1060,7 @@
   {
     "name": "HLL Official - Asia #04",
     "addr": "83.223.197.89",
-    "port": 28200,
-    "removed": 1795895558
+    "port": 28200
   },
   {
     "name": "HLL Official - Asia #03",
@@ -1104,6 +1111,11 @@
     "name": "BUTTON BOYS PODCAST SERVER",
     "addr": "85.208.197.77",
     "port": 7777
+  },
+  {
+    "name": "[GER] Fliesentisch-Veteranen Event #2 | BFTB",
+    "addr": "88.211.219.170",
+    "port": 8530
   },
   {
     "name": "{serverName}",
@@ -1248,7 +1260,8 @@
   {
     "name": "QNZR | SYM FILTERING",
     "addr": "95.135.0.3",
-    "port": 7777
+    "port": 7777,
+    "removed": 1795983615
   },
   {
     "name": "POWERBITS GAMETEAM HLL #3 | LOW PING | PBSGAMETEAM.COM",
