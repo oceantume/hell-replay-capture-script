@@ -42,8 +42,7 @@
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | HLL",
     "addr": "135.181.165.173",
-    "port": 8982,
-    "removed": 1795983615
+    "port": 8982
   },
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | Private&E",
@@ -1050,12 +1049,14 @@
   {
     "name": "HLL Official - Asia #01",
     "addr": "83.223.197.11",
-    "port": 28100
+    "port": 28100,
+    "removed": 1796024934
   },
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796024934
   },
   {
     "name": "HLL Official - Asia #04",
@@ -1065,7 +1066,8 @@
   {
     "name": "HLL Official - Asia #03",
     "addr": "83.223.197.90",
-    "port": 28100
+    "port": 28100,
+    "removed": 1796024934
   },
   {
     "name": "Bunker Boyz",
