@@ -704,13 +704,13 @@
   {
     "name": "HLL Official - US West #02",
     "addr": "45.137.246.13",
-    "port": 28400,
-    "removed": 1795983615
+    "port": 28400
   },
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500
+    "port": 28500,
+    "removed": 1796089382
   },
   {
     "name": "QA Testing - US East #09",
@@ -735,7 +735,8 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600
+    "port": 28600,
+    "removed": 1796089382
   },
   {
     "name": "#1 ☆ UKLL | UK Let Loose | discord.gg/ukll ☆",
@@ -792,6 +793,11 @@
     "name": "VLKㆍCZ & SKㆍvalkyriahll.cz",
     "addr": "51.89.42.34",
     "port": 10165
+  },
+  {
+    "name": "[PL/ENG] Genewskie Bingo - VIP for Seeding",
+    "addr": "54.36.173.226",
+    "port": 8530
   },
   {
     "name": "BR1 HLL (Big Red 1 Gaming) - discord.gg/br1",
@@ -1049,8 +1055,7 @@
   {
     "name": "HLL Official - Asia #01",
     "addr": "83.223.197.11",
-    "port": 28100,
-    "removed": 1796024934
+    "port": 28100
   },
   {
     "name": "HLL Official - Asia #02",
@@ -1061,13 +1066,13 @@
   {
     "name": "HLL Official - Asia #04",
     "addr": "83.223.197.89",
-    "port": 28200
+    "port": 28200,
+    "removed": 1796089382
   },
   {
     "name": "HLL Official - Asia #03",
     "addr": "83.223.197.90",
-    "port": 28100,
-    "removed": 1796024934
+    "port": 28100
   },
   {
     "name": "Bunker Boyz",
