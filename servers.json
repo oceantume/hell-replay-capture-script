@@ -17,7 +17,8 @@
   {
     "name": "NEW GARRYBUSTERS | WARFARE | META MAPS | discord.gg/newgbi",
     "addr": "103.193.80.97",
-    "port": 7787
+    "port": 7787,
+    "removed": 1796176674
   },
   {
     "name": "[AUT|GER] All Cats Are Beauties #ACAB#CAT | Discord.gg/hll-cats",
@@ -47,7 +48,8 @@
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | Private&E",
     "addr": "135.181.165.173",
-    "port": 9224
+    "port": 9224,
+    "removed": 1796176674
   },
   {
     "name": "POWERBITS GAMETEAM HLL #2 | LOW PING | PBSGAMETEAM.COM",
@@ -82,8 +84,7 @@
   {
     "name": "[MAIN] QA Testing - EU #05",
     "addr": "149.102.158.161",
-    "port": 28300,
-    "removed": 1795983615
+    "port": 28300
   },
   {
     "name": "A Qonzer Server Is Born!",
@@ -103,17 +104,20 @@
   {
     "name": "AFTER HOURS OPERATORS | US EAST | DISCORD.GG/AHO",
     "addr": "15.204.170.65",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796176674
   },
   {
     "name": "SOULSNIPER'S SOF | NEW PLAYERS WELCOME | DISCORD.GG/SOULSNIPER",
     "addr": "15.204.170.69",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796176674
   },
   {
     "name": "Glow's Battlegrounds :: Event East :: discord.gg/glows",
     "addr": "15.204.170.72",
-    "port": 7787
+    "port": 7787,
+    "removed": 1796176674
   },
   {
     "name": "[ESP] Black Bees - Español / Spanish",
@@ -300,7 +304,8 @@
   {
     "name": "[FD] - Event Server | [RUS]",
     "addr": "185.70.107.12",
-    "port": 8530
+    "port": 8530,
+    "removed": 1796176674
   },
   {
     "name": "[FD] - Event Server | [RUS]",
@@ -361,22 +366,26 @@
   {
     "name": "Another Qonzer.com server is born!",
     "addr": "193.160.22.139",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796176674
   },
   {
     "name": "ECL :: LONDON :: Powered by Qonzer.com :: S4",
     "addr": "193.160.22.140",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796176674
   },
   {
     "name": "ECL :: LONDON :: Powered by Qonzer.com :: S5",
     "addr": "193.160.22.141",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796176674
   },
   {
     "name": "Another Qonzer.com server is born!",
     "addr": "193.160.22.141",
-    "port": 7787
+    "port": 7787,
+    "removed": 1796176674
   },
   {
     "name": "[FR/BE] ★ 7ème Compagnie #2 ★ discord.gg/7eCie",
@@ -480,12 +489,12 @@
     "port": 7807
   },
   {
-    "name": "ECL :: FRANKFURT :: Powered by Qonzer.com :: S2",
+    "name": "SLB #2",
     "addr": "208.115.206.86",
     "port": 7877
   },
   {
-    "name": "ECL :: PARIS :: Powered by Qonzer.com :: S3",
+    "name": "SLB #3",
     "addr": "208.115.214.220",
     "port": 7787
   },
@@ -515,7 +524,7 @@
     "port": 7777
   },
   {
-    "name": "ECL :: FRANKFURT :: Powered by Qonzer.com :: S1",
+    "name": "SLB #1",
     "addr": "208.115.248.107",
     "port": 7797
   },
@@ -697,6 +706,11 @@
     "port": 7777
   },
   {
+    "name": "SOULSNIPER'S SOF | NEW PLAYERS WELCOME | DISCORD.GG/SOULSNIPER",
+    "addr": "40.27.45.61",
+    "port": 7777
+  },
+  {
     "name": "QA Testing - US West #06",
     "addr": "45.137.246.13",
     "port": 28300
@@ -709,8 +723,7 @@
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500,
-    "removed": 1796089382
+    "port": 28500
   },
   {
     "name": "QA Testing - US East #09",
@@ -735,8 +748,7 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600,
-    "removed": 1796089382
+    "port": 28600
   },
   {
     "name": "#1 ☆ UKLL | UK Let Loose | discord.gg/ukll ☆",
@@ -777,7 +789,13 @@
   {
     "name": "3PARA OFFICIAL | AUSTRALIA | discord.gg/3para",
     "addr": "51.161.197.24",
-    "port": 9620
+    "port": 9620,
+    "removed": 1796176674
+  },
+  {
+    "name": "ECL :: LONDON :: Powered by Qonzer.com :: S5",
+    "addr": "51.38.89.131",
+    "port": 7777
   },
   {
     "name": "[GER] [LwJg46] Bierstube",
@@ -795,7 +813,7 @@
     "port": 10165
   },
   {
-    "name": "[PL/ENG] Genewskie Bingo - VIP for Seeding",
+    "name": "[PL/ENG] Genewskie Bingo • VIP for Seeding • Votemap",
     "addr": "54.36.173.226",
     "port": 8530
   },
@@ -825,7 +843,12 @@
     "port": 7787
   },
   {
-    "name": "[LATAM/ESP] Clan PK | Reclutando | Gordas Abstenerse",
+    "name": "9PZ Central",
+    "addr": "63.143.63.86",
+    "port": 7777
+  },
+  {
+    "name": "Servidor PKdores | Evento en Sesión",
     "addr": "64.20.50.186",
     "port": 8530
   },
@@ -1040,7 +1063,8 @@
   {
     "name": "CLAN CTM | SV. BRASIL | #02 | PRÁCTICAS & COMPETICION",
     "addr": "82.25.9.190",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796176674
   },
   {
     "name": "Eventos Ronin Brasil ★ CAMPEÓN DE LATAM ★ COMPETITIVO ★",
@@ -1060,14 +1084,12 @@
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300,
-    "removed": 1796024934
+    "port": 28300
   },
   {
     "name": "HLL Official - Asia #04",
     "addr": "83.223.197.89",
-    "port": 28200,
-    "removed": 1796089382
+    "port": 28200
   },
   {
     "name": "HLL Official - Asia #03",
@@ -1090,14 +1112,34 @@
     "port": 28300
   },
   {
+    "name": "★Blueberry town ★ [Max level 150] ★ SEEDING VIP (7D)",
+    "addr": "83.223.207.104",
+    "port": 28400
+  },
+  {
     "name": "[TAW] EU SERVER | CASUAL SERVER | DISCORD.GG/TAWHLL",
     "addr": "85.208.197.66",
     "port": 7817
   },
   {
+    "name": "Another Qonzer.com server is born!",
+    "addr": "85.208.197.67",
+    "port": 7777
+  },
+  {
     "name": "RGN #6 -London- Powered by QONZER | discord.gg/RadicalGaming",
     "addr": "85.208.197.68",
     "port": 7777
+  },
+  {
+    "name": "ECL :: LONDON :: Powered by Qonzer.com :: S4",
+    "addr": "85.208.197.68",
+    "port": 7787
+  },
+  {
+    "name": "Another Qonzer.com server is born!",
+    "addr": "85.208.197.69",
+    "port": 7787
   },
   {
     "name": "Mondaze Event Server",
@@ -1283,8 +1325,7 @@
   {
     "name": "℧ | Omen Rekrutiert! [℧ | discord.gg/omenhll ] [GER/ENG]",
     "addr": "95.135.1.18",
-    "port": 7777,
-    "removed": 1795935602
+    "port": 7777
   },
   {
     "name": "[GER] 100.Jäger-Division | Mikrofon & deutsche Sprache erforde",
