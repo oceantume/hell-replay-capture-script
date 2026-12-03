@@ -84,7 +84,8 @@
   {
     "name": "[MAIN] QA Testing - EU #05",
     "addr": "149.102.158.161",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796280834
   },
   {
     "name": "A Qonzer Server Is Born!",
@@ -94,12 +95,14 @@
   {
     "name": "[PL/ENG] POLSKI SERWER | BZ | BYZANTIUM | EVENT",
     "addr": "149.50.126.13",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796280834
   },
   {
     "name": "[DEV] PZJR - Michał",
     "addr": "149.86.227.181",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796280834
   },
   {
     "name": "AFTER HOURS OPERATORS | US EAST | DISCORD.GG/AHO",
@@ -142,7 +145,8 @@
   {
     "name": "QA Testing - EU #02",
     "addr": "176.57.134.30",
-    "port": 28000
+    "port": 28000,
+    "removed": 1796280834
   },
   {
     "name": "HLL Dev Team 1",
@@ -157,7 +161,8 @@
   {
     "name": "QA Testing - EU #03",
     "addr": "176.57.134.62",
-    "port": 28100
+    "port": 28100,
+    "removed": 1796280834
   },
   {
     "name": "[DD] Devil Dogs Europe #2 [EVENT SERVER] | DDclan.org",
@@ -249,7 +254,8 @@
   {
     "name": "VT1",
     "addr": "176.57.171.38",
-    "port": 28100
+    "port": 28100,
+    "removed": 1796280834
   },
   {
     "name": "DSS Casual Camp #1 - Warfare Dutch/English [New players welcome",
@@ -372,14 +378,12 @@
   {
     "name": "ECL :: LONDON :: Powered by Qonzer.com :: S4",
     "addr": "193.160.22.140",
-    "port": 7777,
-    "removed": 1796176674
+    "port": 7777
   },
   {
     "name": "ECL :: LONDON :: Powered by Qonzer.com :: S5",
     "addr": "193.160.22.141",
-    "port": 7777,
-    "removed": 1796176674
+    "port": 7777
   },
   {
     "name": "Another Qonzer.com server is born!",
@@ -511,7 +515,8 @@
   {
     "name": "OKT³︱Event︱#Qonzer",
     "addr": "208.115.226.93",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796280834
   },
   {
     "name": "[StDb] Stoßtrupp Donnerbalken Public/Event [GER] 25+",
@@ -733,7 +738,8 @@
   {
     "name": "HLL Official - US East #01",
     "addr": "45.137.247.33",
-    "port": 28700
+    "port": 28700,
+    "removed": 1796280834
   },
   {
     "name": "HLL Official - US East #02",
@@ -795,7 +801,8 @@
   {
     "name": "ECL :: LONDON :: Powered by Qonzer.com :: S5",
     "addr": "51.38.89.131",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796280834
   },
   {
     "name": "[GER] [LwJg46] Bierstube",
@@ -845,7 +852,8 @@
   {
     "name": "9PZ Central",
     "addr": "63.143.63.86",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796280834
   },
   {
     "name": "Servidor PKdores | Evento en Sesión",
@@ -883,7 +891,7 @@
     "port": 7787
   },
   {
-    "name": "OKT¹︱Wir rekrutieren!︱ENG/GER︱#Qonzer",
+    "name": "OKT¹︱Event︱#Qonzer",
     "addr": "64.31.29.67",
     "port": 7787
   },
@@ -1112,7 +1120,7 @@
     "port": 28300
   },
   {
-    "name": "★Blueberry town ★ [Max level 150] ★ SEEDING VIP (7D)",
+    "name": "★★ Blueberry town ★★[Max level 150] ★ SEEDING VIP (7D",
     "addr": "83.223.207.104",
     "port": 28400
   },
@@ -1275,6 +1283,11 @@
     "name": "Dubs Dawghouse",
     "addr": "92.118.19.74",
     "port": 7787
+  },
+  {
+    "name": "Don't Shoot the Medic's US West Server-New Players Welcome",
+    "addr": "94.250.218.33",
+    "port": 28200
   },
   {
     "name": "⑥︱ THE CIRCLE #6︱WARFARE︱DISCORD.GG/THE-CIRCLE",
