@@ -17,8 +17,7 @@
   {
     "name": "NEW GARRYBUSTERS | WARFARE | META MAPS | discord.gg/newgbi",
     "addr": "103.193.80.97",
-    "port": 7787,
-    "removed": 1796176674
+    "port": 7787
   },
   {
     "name": "[AUT|GER] All Cats Are Beauties #ACAB#CAT | Discord.gg/hll-cats",
@@ -48,8 +47,7 @@
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | Private&E",
     "addr": "135.181.165.173",
-    "port": 9224,
-    "removed": 1796176674
+    "port": 9224
   },
   {
     "name": "POWERBITS GAMETEAM HLL #2 | LOW PING | PBSGAMETEAM.COM",
@@ -101,8 +99,7 @@
   {
     "name": "[DEV] PZJR - Michał",
     "addr": "149.86.227.181",
-    "port": 7777,
-    "removed": 1796280834
+    "port": 7777
   },
   {
     "name": "AFTER HOURS OPERATORS | US EAST | DISCORD.GG/AHO",
@@ -145,8 +142,7 @@
   {
     "name": "QA Testing - EU #02",
     "addr": "176.57.134.30",
-    "port": 28000,
-    "removed": 1796280834
+    "port": 28000
   },
   {
     "name": "HLL Dev Team 1",
@@ -156,13 +152,13 @@
   {
     "name": "HLL Official - Europe #01",
     "addr": "176.57.134.30",
-    "port": 28600
+    "port": 28600,
+    "removed": 1796366702
   },
   {
     "name": "QA Testing - EU #03",
     "addr": "176.57.134.62",
-    "port": 28100,
-    "removed": 1796280834
+    "port": 28100
   },
   {
     "name": "[DD] Devil Dogs Europe #2 [EVENT SERVER] | DDclan.org",
@@ -173,12 +169,6 @@
     "name": "Warfrags Studios",
     "addr": "176.57.140.196",
     "port": 28000
-  },
-  {
-    "name": "Hell let loose (EU) Server by g-portal.com",
-    "addr": "176.57.153.114",
-    "port": 28000,
-    "removed": 1795679839
   },
   {
     "name": "PL/ENG ♦ PZJR Polski Serwer #4 ♦ Event",
@@ -378,12 +368,14 @@
   {
     "name": "ECL :: LONDON :: Powered by Qonzer.com :: S4",
     "addr": "193.160.22.140",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796366702
   },
   {
     "name": "ECL :: LONDON :: Powered by Qonzer.com :: S5",
     "addr": "193.160.22.141",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796366702
   },
   {
     "name": "Another Qonzer.com server is born!",
@@ -498,6 +490,11 @@
     "port": 7877
   },
   {
+    "name": "Another Qonzer.com server is born!",
+    "addr": "208.115.212.78",
+    "port": 7777
+  },
+  {
     "name": "SLB #3",
     "addr": "208.115.214.220",
     "port": 7787
@@ -562,6 +559,11 @@
     "name": "-=GGG=- Gents Gone Gaming https://discord.gg/AnTzBprJMC",
     "addr": "217.182.196.157",
     "port": 8772
+  },
+  {
+    "name": "DK/ENG - HLL Danmark.dk [DKB] - All new players welcome!",
+    "addr": "38.129.4.86",
+    "port": 7797
   },
   {
     "name": "CN#TT天堂Q群548651丨萌新俱乐部丨进群新手补偿",
@@ -738,8 +740,7 @@
   {
     "name": "HLL Official - US East #01",
     "addr": "45.137.247.33",
-    "port": 28700,
-    "removed": 1796280834
+    "port": 28700
   },
   {
     "name": "HLL Official - US East #02",
@@ -755,12 +756,6 @@
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
     "port": 28600
-  },
-  {
-    "name": "#1 ☆ UKLL | UK Let Loose | discord.gg/ukll ☆",
-    "addr": "45.141.225.13",
-    "port": 7777,
-    "removed": 1795727972
   },
   {
     "name": "404 | Eventserver",
@@ -825,7 +820,7 @@
     "port": 8530
   },
   {
-    "name": "BR1 HLL (Big Red 1 Gaming) - discord.gg/br1",
+    "name": "hll Server",
     "addr": "63.143.56.2",
     "port": 7787
   },
@@ -891,7 +886,7 @@
     "port": 7787
   },
   {
-    "name": "OKT¹︱Event︱#Qonzer",
+    "name": "OKT¹︱Wir rekrutieren!︱ENG/GER︱#Qonzer",
     "addr": "64.31.29.67",
     "port": 7787
   },
@@ -1077,12 +1072,14 @@
   {
     "name": "Eventos Ronin Brasil ★ CAMPEÓN DE LATAM ★ COMPETITIVO ★",
     "addr": "82.25.9.35",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796366702
   },
   {
     "name": "DK/ENG - HLL Danmark.dk [DKB] - All new players welcome!",
     "addr": "82.27.3.64",
-    "port": 7787
+    "port": 7787,
+    "removed": 1796366702
   },
   {
     "name": "HLL Official - Asia #01",
@@ -1178,6 +1175,11 @@
     "name": "{serverName}",
     "addr": "89.117.72.86",
     "port": 28600
+  },
+  {
+    "name": "Eventos Ronin Brasil ★ CAMPEÓN DE LATAM ★ COMPETITIVO ★",
+    "addr": "89.39.161.131",
+    "port": 7777
   },
   {
     "name": "王 360 Eventos | Boot Camp Server",
