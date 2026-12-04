@@ -122,7 +122,8 @@
   {
     "name": "[ESP] Black Bees - Español / Spanish",
     "addr": "152.114.195.151",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796397866
   },
   {
     "name": "CN/FJ&GR细雨清风の无规则薯条冲突服Q1095121730",
@@ -219,7 +220,8 @@
   {
     "name": "DevQA - EU #01",
     "addr": "176.57.169.108",
-    "port": 28600
+    "port": 28600,
+    "removed": 1796397866
   },
   {
     "name": "HLL Official - Europe #02",
@@ -730,7 +732,8 @@
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500
+    "port": 28500,
+    "removed": 1796397866
   },
   {
     "name": "QA Testing - US East #09",
@@ -755,12 +758,14 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600
+    "port": 28600,
+    "removed": 1796397866
   },
   {
     "name": "404 | Eventserver",
     "addr": "45.143.199.235",
-    "port": 10165
+    "port": 10165,
+    "removed": 1796397866
   },
   {
     "name": "[FR] LEGION XIII | Entraînement | discord.gg/legiontreize",
@@ -1089,7 +1094,8 @@
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796397866
   },
   {
     "name": "HLL Official - Asia #04",
@@ -1117,7 +1123,7 @@
     "port": 28300
   },
   {
-    "name": "★★ Blueberry town ★★[Max level 150] ★ SEEDING VIP (7D",
+    "name": "[US CENTRAL] Blueberry Town / NEW PLAYERS WELCOME | Max Lv 150 ",
     "addr": "83.223.207.104",
     "port": 28400
   },
@@ -1169,7 +1175,8 @@
   {
     "name": "[GER] Fliesentisch-Veteranen Event #2 | BFTB",
     "addr": "88.211.219.170",
-    "port": 8530
+    "port": 8530,
+    "removed": 1796397866
   },
   {
     "name": "{serverName}",
