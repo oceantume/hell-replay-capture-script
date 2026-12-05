@@ -463,12 +463,6 @@
     "port": 7777
   },
   {
-    "name": "OKT¹︱Wir rekrutieren!︱ENG/GER︱#Qonzer",
-    "addr": "208.115.206.37",
-    "port": 7787,
-    "removed": 1795895558
-  },
-  {
     "name": "Polski Serwer | PL ※ ENG | DGM | Polski/Polish Server | New P",
     "addr": "208.115.206.38",
     "port": 7787
@@ -492,6 +486,11 @@
     "name": "SLB #3",
     "addr": "208.115.214.220",
     "port": 7787
+  },
+  {
+    "name": "OKT︱Event︱#Qonzer",
+    "addr": "208.115.226.2",
+    "port": 7777
   },
   {
     "name": "[GER] 106. Panzerbrigade | Wir rekrutieren! | discord.gg/106hll",
@@ -635,12 +634,6 @@
     "port": 7777
   },
   {
-    "name": "Syndicate|LVL 50+|Competitive Public Server",
-    "addr": "40.27.42.8",
-    "port": 7777,
-    "removed": 1795895558
-  },
-  {
     "name": "Tonkies Offensive | 24/7 Offensive Only US West",
     "addr": "40.27.44.10",
     "port": 7777
@@ -723,8 +716,7 @@
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500,
-    "removed": 1796397866
+    "port": 28500
   },
   {
     "name": "QA Testing - US East #09",
@@ -739,7 +731,8 @@
   {
     "name": "HLL Official - US East #02",
     "addr": "45.137.247.5",
-    "port": 28000
+    "port": 28000,
+    "removed": 1796501810
   },
   {
     "name": "HLL Playtest Server - US #01",
@@ -749,8 +742,7 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600,
-    "removed": 1796397866
+    "port": 28600
   },
   {
     "name": "404 | Eventserver",
@@ -816,7 +808,7 @@
     "port": 8530
   },
   {
-    "name": "hll Server",
+    "name": "[BR1] Big Red One Gaming - discord.gg/br1",
     "addr": "63.143.56.2",
     "port": 7787
   },
@@ -1062,8 +1054,7 @@
   {
     "name": "Eventos Ronin Brasil ★ CAMPEÓN DE LATAM ★ COMPETITIVO ★",
     "addr": "82.25.9.35",
-    "port": 7777,
-    "removed": 1796366702
+    "port": 7777
   },
   {
     "name": "DK/ENG - HLL Danmark.dk [DKB] - All new players welcome!",
@@ -1079,8 +1070,7 @@
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300,
-    "removed": 1796397866
+    "port": 28300
   },
   {
     "name": "HLL Official - Asia #04",
@@ -1150,7 +1140,8 @@
   {
     "name": "Partum Verse Networks | HLL | Offensive Only | LOW PING",
     "addr": "85.208.197.76",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796501810
   },
   {
     "name": "BUTTON BOYS PODCAST SERVER",
