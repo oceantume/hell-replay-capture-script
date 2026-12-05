@@ -17,7 +17,8 @@
   {
     "name": "NEW GARRYBUSTERS | WARFARE | META MAPS | discord.gg/newgbi",
     "addr": "103.193.80.97",
-    "port": 7787
+    "port": 7787,
+    "removed": 1796431720
   },
   {
     "name": "[AUT|GER] All Cats Are Beauties #ACAB#CAT | Discord.gg/hll-cats",
@@ -159,7 +160,8 @@
   {
     "name": "QA Testing - EU #03",
     "addr": "176.57.134.62",
-    "port": 28100
+    "port": 28100,
+    "removed": 1796431720
   },
   {
     "name": "[DD] Devil Dogs Europe #2 [EVENT SERVER] | DDclan.org",
@@ -220,8 +222,7 @@
   {
     "name": "DevQA - EU #01",
     "addr": "176.57.169.108",
-    "port": 28600,
-    "removed": 1796397866
+    "port": 28600
   },
   {
     "name": "HLL Official - Europe #02",
@@ -302,14 +303,7 @@
   {
     "name": "[FD] - Event Server | [RUS]",
     "addr": "185.70.107.12",
-    "port": 8530,
-    "removed": 1796176674
-  },
-  {
-    "name": "[FD] - Event Server | [RUS]",
-    "addr": "185.70.107.12",
-    "port": 9075,
-    "removed": 1795813227
+    "port": 8530
   },
   {
     "name": "#1 | HLL-FRONTLINE.DK | NEW PLAYERS WELCOME | DANMARK",
@@ -706,8 +700,7 @@
   {
     "name": "Pathfinders | Event Server",
     "addr": "40.27.45.15",
-    "port": 7777,
-    "removed": 1795983615
+    "port": 7777
   },
   {
     "name": "[SiR] Gaming - All Skirmish, All the Time!",
@@ -722,7 +715,8 @@
   {
     "name": "QA Testing - US West #06",
     "addr": "45.137.246.13",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796431720
   },
   {
     "name": "HLL Official - US West #02",
@@ -1345,7 +1339,7 @@
     "port": 7777
   },
   {
-    "name": "℧ | Omen Rekrutiert! [℧ | discord.gg/omenhll ] [GER/ENG]",
+    "name": "! ! !GERMAN BATTLEGROUND #1 | LOW PING | GBG-HLL.COM | GER ENG",
     "addr": "95.135.1.18",
     "port": 7777
   },
