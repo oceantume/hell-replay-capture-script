@@ -83,7 +83,8 @@
   {
     "name": "[MAIN] QA Testing - EU #05",
     "addr": "149.102.158.161",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796540780
   },
   {
     "name": "A Qonzer Server Is Born!",
@@ -153,7 +154,8 @@
   {
     "name": "HLL Official - Europe #01",
     "addr": "176.57.134.30",
-    "port": 28600
+    "port": 28600,
+    "removed": 1796540780
   },
   {
     "name": "QA Testing - EU #03",
@@ -208,7 +210,8 @@
   {
     "name": "DevQA - EU #02",
     "addr": "176.57.169.108",
-    "port": 28200
+    "port": 28200,
+    "removed": 1796540780
   },
   {
     "name": "QA Testing - EU #04",
@@ -249,7 +252,8 @@
   {
     "name": "DSS Casual Camp #1 - Warfare Dutch/English [New players welcome",
     "addr": "176.57.171.38",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796540780
   },
   {
     "name": "Hell let loose (EU) Server by g-portal.com",
@@ -300,8 +304,7 @@
   {
     "name": "[FD] - Event Server | [RUS]",
     "addr": "185.70.107.12",
-    "port": 8530,
-    "removed": 1796459805
+    "port": 8530
   },
   {
     "name": "#1 | HLL-FRONTLINE.DK | NEW PLAYERS WELCOME | DANMARK",
@@ -503,10 +506,9 @@
     "port": 7777
   },
   {
-    "name": "OKT³︱Event︱#Qonzer",
+    "name": "Q's Qonzer.com | Event Server | Italy",
     "addr": "208.115.226.93",
-    "port": 7777,
-    "removed": 1796280834
+    "port": 7777
   },
   {
     "name": "[StDb] Stoßtrupp Donnerbalken Public/Event [GER] 25+",
@@ -839,7 +841,7 @@
     "removed": 1796280834
   },
   {
-    "name": "[LATAM/ESP] Clan PK | Reclutando | VIP PRIMEROS 40 POR SEED.",
+    "name": "Servidor PKdores | Evento en Sesión",
     "addr": "64.20.50.186",
     "port": 8530
   },
@@ -992,12 +994,6 @@
     "name": "Wyoming Rangers | Chicago",
     "addr": "74.63.231.2",
     "port": 7787
-  },
-  {
-    "name": "[LATAM/ESP] Mono Huevo | 7 dias VIP x Seed",
-    "addr": "78.111.102.94",
-    "port": 7777,
-    "removed": 1795935602
   },
   {
     "name": "[LATAM] - EL PATIO DE LA D.C. / DELTA CORPS - ESTAMOS RECLUTAND",
