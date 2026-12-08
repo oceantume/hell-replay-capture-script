@@ -58,12 +58,14 @@
   {
     "name": "⑤︱THE CIRCLE #5︱OFFENSIVE︱NEW PLAYERS WELCOME︱DISCORD",
     "addr": "139.28.17.146",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796752886
   },
   {
     "name": "[TGL] TheGulagLounge.com | Sponsored by Aether",
     "addr": "139.28.17.149",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796752886
   },
   {
     "name": "[GER] CKO | Chaoskommando MIC-Pflicht German",
@@ -83,8 +85,7 @@
   {
     "name": "[MAIN] QA Testing - EU #05",
     "addr": "149.102.158.161",
-    "port": 28300,
-    "removed": 1796540780
+    "port": 28300
   },
   {
     "name": "A Qonzer Server Is Born!",
@@ -127,7 +128,7 @@
     "removed": 1796397866
   },
   {
-    "name": "CN/FJ&GR细雨清风の无规则薯条冲突服Q1095121730",
+    "name": "CN/FJ细雨清风の无规则薯条冲突服Q1095121730",
     "addr": "154.45.251.74",
     "port": 7777
   },
@@ -209,8 +210,7 @@
   {
     "name": "DevQA - EU #02",
     "addr": "176.57.169.108",
-    "port": 28200,
-    "removed": 1796540780
+    "port": 28200
   },
   {
     "name": "QA Testing - EU #04",
@@ -474,7 +474,7 @@
     "port": 7807
   },
   {
-    "name": "ECL :: FRANKFURT :: Powered by Qonzer.com :: S2",
+    "name": "SLB #2",
     "addr": "208.115.206.86",
     "port": 7877
   },
@@ -484,7 +484,7 @@
     "port": 7777
   },
   {
-    "name": "ECL :: PARIS :: Powered by Qonzer.com :: S3",
+    "name": "SLB #3",
     "addr": "208.115.214.220",
     "port": 7787
   },
@@ -520,7 +520,7 @@
     "port": 7777
   },
   {
-    "name": "ECL :: FRANKFURT :: Powered by Qonzer.com :: S1",
+    "name": "SLB #1",
     "addr": "208.115.248.107",
     "port": 7797
   },
@@ -743,7 +743,8 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600
+    "port": 28600,
+    "removed": 1796752886
   },
   {
     "name": "404 | Eventserver",
@@ -1062,13 +1063,13 @@
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796752886
   },
   {
     "name": "HLL Official - Asia #04",
     "addr": "83.223.197.89",
-    "port": 28200,
-    "removed": 1796694368
+    "port": 28200
   },
   {
     "name": "HLL Official - Asia #03",
@@ -1271,7 +1272,8 @@
   {
     "name": "⑥︱ THE CIRCLE #6︱WARFARE︱DISCORD.GG/THE-CIRCLE",
     "addr": "95.135.0.15",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796752886
   },
   {
     "name": "①︱THE CIRCLE #1︱EVENTS JUNIORS︱DISCORD.GG/THE-CIRCLE",
