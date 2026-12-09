@@ -58,14 +58,12 @@
   {
     "name": "⑤︱THE CIRCLE #5︱OFFENSIVE︱NEW PLAYERS WELCOME︱DISCORD",
     "addr": "139.28.17.146",
-    "port": 7777,
-    "removed": 1796752886
+    "port": 7777
   },
   {
     "name": "[TGL] TheGulagLounge.com | Sponsored by Aether",
     "addr": "139.28.17.149",
-    "port": 7777,
-    "removed": 1796752886
+    "port": 7777
   },
   {
     "name": "[GER] CKO | Chaoskommando MIC-Pflicht German",
@@ -137,7 +135,8 @@
   {
     "name": "HLL Official - Europe #01",
     "addr": "176.57.134.30",
-    "port": 28600
+    "port": 28600,
+    "removed": 1796848311
   },
   {
     "name": "QA Testing - EU #03",
@@ -258,8 +257,7 @@
   {
     "name": "Hosted by GTXGaming.co.uk",
     "addr": "185.206.148.204",
-    "port": 9075,
-    "removed": 1796459805
+    "port": 9075
   },
   {
     "name": "[13SNC]'s Special Needs Server",
@@ -713,8 +711,7 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600,
-    "removed": 1796752886
+    "port": 28600
   },
   {
     "name": "404 | Eventserver",
@@ -1026,8 +1023,7 @@
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300,
-    "removed": 1796752886
+    "port": 28300
   },
   {
     "name": "HLL Official - Asia #04",
@@ -1235,8 +1231,7 @@
   {
     "name": "⑥︱ THE CIRCLE #6︱WARFARE︱DISCORD.GG/THE-CIRCLE",
     "addr": "95.135.0.15",
-    "port": 7777,
-    "removed": 1796752886
+    "port": 7777
   },
   {
     "name": "①︱THE CIRCLE #1︱EVENTS JUNIORS︱DISCORD.GG/THE-CIRCLE",
