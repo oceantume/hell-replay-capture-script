@@ -83,18 +83,13 @@
   {
     "name": "[MAIN] QA Testing - EU #05",
     "addr": "149.102.158.161",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796911826
   },
   {
     "name": "A Qonzer Server Is Born!",
     "addr": "149.202.93.27",
     "port": 7807
-  },
-  {
-    "name": "[PL/ENG] POLSKI SERWER | BZ | BYZANTIUM | EVENT",
-    "addr": "149.50.126.13",
-    "port": 7777,
-    "removed": 1796280834
   },
   {
     "name": "[DEV] PZJR - Michał",
@@ -135,8 +130,7 @@
   {
     "name": "HLL Official - Europe #01",
     "addr": "176.57.134.30",
-    "port": 28600,
-    "removed": 1796848311
+    "port": 28600
   },
   {
     "name": "QA Testing - EU #03",
@@ -191,7 +185,8 @@
   {
     "name": "DevQA - EU #02",
     "addr": "176.57.169.108",
-    "port": 28200
+    "port": 28200,
+    "removed": 1796911826
   },
   {
     "name": "QA Testing - EU #04",
@@ -222,12 +217,6 @@
     "name": "[GER] Sandkasten der 106. Panzerbrigade | discord.gg/106hll",
     "addr": "176.57.171.140",
     "port": 28400
-  },
-  {
-    "name": "VT1",
-    "addr": "176.57.171.38",
-    "port": 28100,
-    "removed": 1796280834
   },
   {
     "name": "DSS Casual Camp #1 - Warfare Dutch/English [New players welcome",
@@ -605,7 +594,8 @@
   {
     "name": "Tonkies Offensive | 24/7 Offensive Only US West",
     "addr": "40.27.44.10",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796911826
   },
   {
     "name": "EASY Company | New Players Welcome | DISCORD.GG/EASYCOMPANY | Q",
@@ -711,7 +701,8 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600
+    "port": 28600,
+    "removed": 1796911826
   },
   {
     "name": "404 | Eventserver",
@@ -743,12 +734,6 @@
     "name": "1st CANZUK | Digger Company AU | https://discord.gg/1stcanzukbr",
     "addr": "51.161.197.24",
     "port": 9075
-  },
-  {
-    "name": "ECL :: LONDON :: Powered by Qonzer.com :: S5",
-    "addr": "51.38.89.131",
-    "port": 7777,
-    "removed": 1796280834
   },
   {
     "name": "[GER] [LwJg46] Bierstube",
@@ -794,12 +779,6 @@
     "name": "Mikey's Marauders / US CENTRAL / discord.gg/mikeys-mm",
     "addr": "63.143.63.83",
     "port": 7787
-  },
-  {
-    "name": "9PZ Central",
-    "addr": "63.143.63.86",
-    "port": 7777,
-    "removed": 1796280834
   },
   {
     "name": "Servidor PKdores | Evento en Sesión",
@@ -894,14 +873,15 @@
     "port": 7777
   },
   {
-    "name": "ΝΛ51 - Competitive",
+    "name": "team17 | Sweaty Pub | Seed=VIP | NY",
     "addr": "64.31.58.60",
     "port": 7777
   },
   {
     "name": "Bad Intentions - Event [US EAST]",
     "addr": "64.31.59.78",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796911826
   },
   {
     "name": "RGN #2 -LA- Powered by QONZER | discord.gg/RadicalGaming",
@@ -963,6 +943,11 @@
     "name": "Wyoming Rangers | Chicago",
     "addr": "74.63.231.2",
     "port": 7787
+  },
+  {
+    "name": "HLL Server",
+    "addr": "78.111.102.94",
+    "port": 7777
   },
   {
     "name": "[LATAM] - EL PATIO DE LA D.C. / DELTA CORPS - ESTAMOS RECLUTAND",
@@ -1271,7 +1256,8 @@
   {
     "name": "! ! !GERMAN BATTLEGROUND #1 | LOW PING | GBG-HLL.COM | GER ENG",
     "addr": "95.135.1.18",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796911826
   },
   {
     "name": "[GER] 100.Jäger-Division | Mikrofon & deutsche Sprache erforde",
