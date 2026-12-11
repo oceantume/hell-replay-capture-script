@@ -12,7 +12,8 @@
   {
     "name": "BigD.com.au AU#1 | Map Voting | discord.gg/bigd",
     "addr": "103.193.80.26",
-    "port": 7807
+    "port": 7807,
+    "removed": 1796979899
   },
   {
     "name": "NEW GARRYBUSTERS | WARFARE | META MAPS | discord.gg/newgbi",
@@ -191,7 +192,8 @@
   {
     "name": "QA Testing - EU #04",
     "addr": "176.57.169.108",
-    "port": 28500
+    "port": 28500,
+    "removed": 1796979899
   },
   {
     "name": "DevQA - EU #01",
@@ -221,7 +223,8 @@
   {
     "name": "DSS Casual Camp #1 - Warfare Dutch/English [New players welcome",
     "addr": "176.57.171.38",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796979899
   },
   {
     "name": "Hell let loose (EU) Server by g-portal.com",
@@ -281,7 +284,8 @@
   {
     "name": "SOULSNIPER'S EVENT AND TESTING SERVER",
     "addr": "192.169.86.108",
-    "port": 7787
+    "port": 7787,
+    "removed": 1796979899
   },
   {
     "name": "5th Ranger Battalion | 5thrb.com | Recruiting | All Welcome",
@@ -322,18 +326,6 @@
     "name": "Gebatron Gaming's Proving Grounds - HLL Campus",
     "addr": "192.169.95.202",
     "port": 9075
-  },
-  {
-    "name": "ECL :: LONDON :: Powered by Qonzer.com :: S4",
-    "addr": "193.160.22.140",
-    "port": 7777,
-    "removed": 1796366702
-  },
-  {
-    "name": "ECL :: LONDON :: Powered by Qonzer.com :: S5",
-    "addr": "193.160.22.141",
-    "port": 7777,
-    "removed": 1796366702
   },
   {
     "name": "[FR/BE] ★ 7ème Compagnie #2 ★ discord.gg/7eCie",
@@ -512,6 +504,11 @@
     "port": 8772
   },
   {
+    "name": "! ! !GERMAN BATTLEGROUND #1 | LOW PING | GBG-HLL.COM | GER ENG",
+    "addr": "38.129.4.50",
+    "port": 7807
+  },
+  {
     "name": "DK/ENG - HLL Danmark.dk [DKB] - All new players welcome!",
     "addr": "38.129.4.86",
     "port": 7797
@@ -666,7 +663,8 @@
   {
     "name": "QA Testing - US West #06",
     "addr": "45.137.246.13",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796979899
   },
   {
     "name": "HLL Official - US West #02",
@@ -681,7 +679,8 @@
   {
     "name": "QA Testing - US East #09",
     "addr": "45.137.247.33",
-    "port": 28200
+    "port": 28200,
+    "removed": 1796979899
   },
   {
     "name": "HLL Official - US East #01",
@@ -886,7 +885,8 @@
   {
     "name": "RGN #2 -LA- Powered by QONZER | discord.gg/RadicalGaming",
     "addr": "64.31.6.92",
-    "port": 7787
+    "port": 7787,
+    "removed": 1796979899
   },
   {
     "name": "Chimera | Us West | Comp and Training | discord.gg/CHMA",
@@ -992,13 +992,8 @@
   {
     "name": "Eventos Ronin Brasil ★ CAMPEÓN DE LATAM ★ COMPETITIVO ★",
     "addr": "82.25.9.35",
-    "port": 7777
-  },
-  {
-    "name": "DK/ENG - HLL Danmark.dk [DKB] - All new players welcome!",
-    "addr": "82.27.3.64",
-    "port": 7787,
-    "removed": 1796366702
+    "port": 7777,
+    "removed": 1796979899
   },
   {
     "name": "HLL Official - Asia #01",
@@ -1100,7 +1095,8 @@
   {
     "name": "Eventos Ronin Brasil ★ CAMPEÓN DE LATAM ★ COMPETITIVO ★",
     "addr": "89.39.161.131",
-    "port": 7777
+    "port": 7777,
+    "removed": 1796979899
   },
   {
     "name": "王 360 Eventos | Boot Camp Server",
@@ -1161,7 +1157,8 @@
   {
     "name": "[LATAM] Hagamos Garris ★ RONIN CAMPEÓN LATAM ★ RECLUTANDO",
     "addr": "89.39.161.244",
-    "port": 7887
+    "port": 7887,
+    "removed": 1796979899
   },
   {
     "name": "[LATAM/ESP] Cruz de Hierro",
@@ -1196,12 +1193,14 @@
   {
     "name": "HLL Official - South America #03",
     "addr": "89.43.106.36",
-    "port": 28300
+    "port": 28300,
+    "removed": 1796979899
   },
   {
     "name": "HLL Official - South America #04",
     "addr": "89.43.106.36",
-    "port": 28400
+    "port": 28400,
+    "removed": 1796979899
   },
   {
     "name": "Dubs Dawghouse",
