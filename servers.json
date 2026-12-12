@@ -83,8 +83,7 @@
   {
     "name": "[MAIN] QA Testing - EU #05",
     "addr": "149.102.158.161",
-    "port": 28300,
-    "removed": 1796911826
+    "port": 28300
   },
   {
     "name": "A Qonzer Server Is Born!",
@@ -179,8 +178,7 @@
   {
     "name": "DevQA - EU #02",
     "addr": "176.57.169.108",
-    "port": 28200,
-    "removed": 1796911826
+    "port": 28200
   },
   {
     "name": "QA Testing - EU #04",
@@ -398,7 +396,8 @@
   {
     "name": "WTH Training Server",
     "addr": "208.115.206.195",
-    "port": 7787
+    "port": 7787,
+    "removed": 1797112574
   },
   {
     "name": "[DD] Devil Dogs Europe #1 | DDclan.org",
@@ -661,8 +660,7 @@
   {
     "name": "QA Testing - US West #06",
     "addr": "45.137.246.13",
-    "port": 28300,
-    "removed": 1796979899
+    "port": 28300
   },
   {
     "name": "HLL Official - US West #02",
@@ -677,8 +675,7 @@
   {
     "name": "QA Testing - US East #09",
     "addr": "45.137.247.33",
-    "port": 28200,
-    "removed": 1796979899
+    "port": 28200
   },
   {
     "name": "HLL Official - US East #01",
@@ -937,7 +934,8 @@
   {
     "name": "HLL Server",
     "addr": "78.111.102.94",
-    "port": 7777
+    "port": 7777,
+    "removed": 1797112574
   },
   {
     "name": "[LATAM] - EL PATIO DE LA D.C. / DELTA CORPS - ESTAMOS RECLUTAND",
@@ -1020,7 +1018,7 @@
     "port": 28300
   },
   {
-    "name": "Blueberry Town [NEW PLAYERS WELCOME] Max Lv 200 | SEEDING 7D VI",
+    "name": "Blueberry Town [NEW PLAYERS WELCOME] | SEEDING 7D VIP",
     "addr": "83.223.207.104",
     "port": 28400
   },
@@ -1058,12 +1056,6 @@
     "name": "GREYHOUND NIGHT - BLUE | https://discord.gg/greyhounds",
     "addr": "85.208.197.70",
     "port": 7817
-  },
-  {
-    "name": "Partum Verse Networks | HLL | Offensive Only | LOW PING",
-    "addr": "85.208.197.76",
-    "port": 7777,
-    "removed": 1796501810
   },
   {
     "name": "BUTTON BOYS PODCAST SERVER",
