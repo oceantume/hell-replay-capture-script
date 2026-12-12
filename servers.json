@@ -12,8 +12,7 @@
   {
     "name": "BigD.com.au AU#1 | Map Voting | discord.gg/bigd",
     "addr": "103.193.80.26",
-    "port": 7807,
-    "removed": 1796979899
+    "port": 7807
   },
   {
     "name": "NEW GARRYBUSTERS | WARFARE | META MAPS | discord.gg/newgbi",
@@ -96,12 +95,6 @@
     "name": "[DEV] PZJR - Michał",
     "addr": "149.86.227.181",
     "port": 7777
-  },
-  {
-    "name": "[ESP] Black Bees - Español / Spanish",
-    "addr": "152.114.195.151",
-    "port": 7777,
-    "removed": 1796397866
   },
   {
     "name": "CN/FJ细雨清风の无规则薯条冲突服Q1095121730",
@@ -192,8 +185,7 @@
   {
     "name": "QA Testing - EU #04",
     "addr": "176.57.169.108",
-    "port": 28500,
-    "removed": 1796979899
+    "port": 28500
   },
   {
     "name": "DevQA - EU #01",
@@ -272,7 +264,7 @@
     "port": 11255
   },
   {
-    "name": "[FD] - Event Server | [RUS]",
+    "name": "[FD] - Public Server | [RUS]",
     "addr": "185.70.107.12",
     "port": 8530
   },
@@ -284,8 +276,7 @@
   {
     "name": "SOULSNIPER'S EVENT AND TESTING SERVER",
     "addr": "192.169.86.108",
-    "port": 7787,
-    "removed": 1796979899
+    "port": 7787
   },
   {
     "name": "5th Ranger Battalion | 5thrb.com | Recruiting | All Welcome",
@@ -345,7 +336,8 @@
   {
     "name": "[FR/BE] ★ 7ème Compagnie #4 ★ discord.gg/7eCie",
     "addr": "193.160.23.22",
-    "port": 7777
+    "port": 7777,
+    "removed": 1797054103
   },
   {
     "name": "[FR/BE/QC] Fossils & Company #1 - French Only",
@@ -360,7 +352,8 @@
   {
     "name": "nitrado.net gameserver qKeG_Loh",
     "addr": "195.82.158.186",
-    "port": 20500
+    "port": 20500,
+    "removed": 1797054103
   },
   {
     "name": "[13SNC]'s Daycare Services",
@@ -446,6 +439,11 @@
     "name": "[GER] 106. Panzerbrigade | Wir rekrutieren! | discord.gg/106hll",
     "addr": "208.115.226.2",
     "port": 7817
+  },
+  {
+    "name": "! ! !GERMAN BATTLEGROUND #2 | COMEBACK | GBG-HLL.COM | GER ENG",
+    "addr": "208.115.226.4",
+    "port": 7777
   },
   {
     "name": "[GER] Fliesentisch-Veteranen Event | BFTB |",
@@ -700,14 +698,7 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600,
-    "removed": 1796911826
-  },
-  {
-    "name": "404 | Eventserver",
-    "addr": "45.143.199.235",
-    "port": 10165,
-    "removed": 1796397866
+    "port": 28600
   },
   {
     "name": "[FR] LEGION XIII | Entraînement | discord.gg/legiontreize",
@@ -885,8 +876,7 @@
   {
     "name": "RGN #2 -LA- Powered by QONZER | discord.gg/RadicalGaming",
     "addr": "64.31.6.92",
-    "port": 7787,
-    "removed": 1796979899
+    "port": 7787
   },
   {
     "name": "Chimera | Us West | Comp and Training | discord.gg/CHMA",
@@ -992,8 +982,7 @@
   {
     "name": "Eventos Ronin Brasil ★ CAMPEÓN DE LATAM ★ COMPETITIVO ★",
     "addr": "82.25.9.35",
-    "port": 7777,
-    "removed": 1796979899
+    "port": 7777
   },
   {
     "name": "HLL Official - Asia #01",
@@ -1082,12 +1071,6 @@
     "port": 7777
   },
   {
-    "name": "[GER] Fliesentisch-Veteranen Event #2 | BFTB",
-    "addr": "88.211.219.170",
-    "port": 8530,
-    "removed": 1796397866
-  },
-  {
     "name": "{serverName}",
     "addr": "89.117.72.86",
     "port": 28600
@@ -1095,8 +1078,7 @@
   {
     "name": "Eventos Ronin Brasil ★ CAMPEÓN DE LATAM ★ COMPETITIVO ★",
     "addr": "89.39.161.131",
-    "port": 7777,
-    "removed": 1796979899
+    "port": 7777
   },
   {
     "name": "王 360 Eventos | Boot Camp Server",
@@ -1157,8 +1139,7 @@
   {
     "name": "[LATAM] Hagamos Garris ★ RONIN CAMPEÓN LATAM ★ RECLUTANDO",
     "addr": "89.39.161.244",
-    "port": 7887,
-    "removed": 1796979899
+    "port": 7887
   },
   {
     "name": "[LATAM/ESP] Cruz de Hierro",
@@ -1193,14 +1174,17 @@
   {
     "name": "HLL Official - South America #03",
     "addr": "89.43.106.36",
-    "port": 28300,
-    "removed": 1796979899
+    "port": 28300
   },
   {
     "name": "HLL Official - South America #04",
     "addr": "89.43.106.36",
-    "port": 28400,
-    "removed": 1796979899
+    "port": 28400
+  },
+  {
+    "name": "End of Existence | VoidExistence.com",
+    "addr": "92.118.18.88",
+    "port": 7797
   },
   {
     "name": "Dubs Dawghouse",
