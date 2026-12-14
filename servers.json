@@ -69,8 +69,7 @@
   {
     "name": "[GER] CKO | Chaoskommando MIC-Pflicht German",
     "addr": "141.95.33.70",
-    "port": 12345,
-    "removed": 1797166886
+    "port": 12345
   },
   {
     "name": "GER｜Trümmertruppe(TЯÜM)◦MIC German /dietruemmertruppe.de",
@@ -85,7 +84,8 @@
   {
     "name": "[MAIN] QA Testing - EU #05",
     "addr": "149.102.158.161",
-    "port": 28300
+    "port": 28300,
+    "removed": 1797233912
   },
   {
     "name": "A Qonzer Server Is Born!",
@@ -116,7 +116,8 @@
   {
     "name": "QA Testing - EU #02",
     "addr": "176.57.134.30",
-    "port": 28000
+    "port": 28000,
+    "removed": 1797233912
   },
   {
     "name": "HLL Dev Team 1",
@@ -126,8 +127,7 @@
   {
     "name": "HLL Official - Europe #01",
     "addr": "176.57.134.30",
-    "port": 28600,
-    "removed": 1797166886
+    "port": 28600
   },
   {
     "name": "QA Testing - EU #03",
@@ -172,7 +172,8 @@
   {
     "name": "QA Testing - EU #01",
     "addr": "176.57.168.38",
-    "port": 28100
+    "port": 28100,
+    "removed": 1797233912
   },
   {
     "name": "Team17 CERT",
@@ -182,7 +183,8 @@
   {
     "name": "DevQA - EU #02",
     "addr": "176.57.169.108",
-    "port": 28200
+    "port": 28200,
+    "removed": 1797233912
   },
   {
     "name": "QA Testing - EU #04",
@@ -197,8 +199,7 @@
   {
     "name": "HLL Official - Europe #02",
     "addr": "176.57.169.108",
-    "port": 28700,
-    "removed": 1797166886
+    "port": 28700
   },
   {
     "name": "Hermanos de sangre -HDS- (ESP)",
@@ -249,13 +250,17 @@
   {
     "name": "[13SNC]'s Special Needs Server",
     "addr": "185.216.144.75",
-    "port": 11255,
-    "removed": 1797166886
+    "port": 11255
   },
   {
     "name": "BAKER SIX | UK Warfare | New Players Welcome",
     "addr": "185.216.144.75",
     "port": 8530
+  },
+  {
+    "name": "daddydave",
+    "addr": "185.216.144.75",
+    "port": 9075
   },
   {
     "name": "[RUS] EG Русский CEPBEP|Russian[LVL10+] | eghll.ru",
@@ -465,7 +470,7 @@
     "port": 7807
   },
   {
-    "name": "THE OLD BREED | MIL-SIM | RECRUITING | USE",
+    "name": "The Old Breed [TOB] | Mil-Sim | Recruiting All",
     "addr": "208.115.246.162",
     "port": 7777
   },
@@ -611,12 +616,6 @@
     "port": 7777
   },
   {
-    "name": "[Merc] US West | Discord.gg/m3rc",
-    "addr": "40.27.44.13",
-    "port": 7777,
-    "removed": 1796588252
-  },
-  {
     "name": "I Love Playing Apex",
     "addr": "40.27.44.15",
     "port": 7777
@@ -662,6 +661,11 @@
     "port": 7777
   },
   {
+    "name": "Glow's Battlegrounds :: Event East :: discord.gg/glows",
+    "addr": "40.27.45.16",
+    "port": 7787
+  },
+  {
     "name": "SOULSNIPER'S SOF | NEW PLAYERS WELCOME | DISCORD.GG/SOULSNIPER",
     "addr": "40.27.45.61",
     "port": 7777
@@ -669,7 +673,8 @@
   {
     "name": "QA Testing - US West #06",
     "addr": "45.137.246.13",
-    "port": 28300
+    "port": 28300,
+    "removed": 1797233912
   },
   {
     "name": "HLL Official - US West #02",
@@ -679,12 +684,14 @@
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500
+    "port": 28500,
+    "removed": 1797233912
   },
   {
     "name": "QA Testing - US East #09",
     "addr": "45.137.247.33",
-    "port": 28200
+    "port": 28200,
+    "removed": 1797233912
   },
   {
     "name": "HLL Official - US East #01",
@@ -719,8 +726,7 @@
   {
     "name": "[AnE] Let Loose UK & [LL] Lost Legion EU - All welcome",
     "addr": "45.143.199.235",
-    "port": 8530,
-    "removed": 1797166886
+    "port": 8530
   },
   {
     "name": "[1st MRB] 1st Marine Raider Battalion - Public discord.gg/1stmr",
@@ -731,6 +737,11 @@
     "name": "1st CANZUK | Digger Company AU | https://discord.gg/1stcanzukbr",
     "addr": "51.161.197.24",
     "port": 9075
+  },
+  {
+    "name": "3PARA OFFICIAL | AUSTRALIA | discord.gg/3para",
+    "addr": "51.161.197.24",
+    "port": 9620
   },
   {
     "name": "[GER] [LwJg46] Bierstube",
@@ -745,8 +756,7 @@
   {
     "name": "VLKㆍCZ & SKㆍvalkyriahll.cz",
     "addr": "51.89.42.34",
-    "port": 10165,
-    "removed": 1797166886
+    "port": 10165
   },
   {
     "name": "[PL/ENG] Genewskie Bingo • VIP for Seeding • Votemap",
@@ -835,12 +845,6 @@
     "port": 7777
   },
   {
-    "name": "[ESP/LATAM]MARTILLO★SOVIET|ALL MAPS|Guerra/Ofensiva|Día/Noch",
-    "addr": "64.31.31.126",
-    "port": 7777,
-    "removed": 1796588252
-  },
-  {
     "name": "Chimera | Japan | discord.gg/CHMA",
     "addr": "64.31.32.210",
     "port": 7777
@@ -887,12 +891,6 @@
     "port": 7787
   },
   {
-    "name": "Chimera | Us West | Comp and Training | discord.gg/CHMA",
-    "addr": "64.31.61.92",
-    "port": 7777,
-    "removed": 1796588252
-  },
-  {
     "name": "♤CtrlAlt-Defeat NA2 Veteran Server",
     "addr": "64.31.62.74",
     "port": 7777
@@ -915,8 +913,7 @@
   {
     "name": "[13SNC]'s Rejects US East",
     "addr": "67.217.48.14",
-    "port": 8530,
-    "removed": 1797166886
+    "port": 8530
   },
   {
     "name": "Hot Dog 7 | The Outpost | Discord.gg/Theoutpost | US East",
@@ -972,7 +969,8 @@
   {
     "name": "[FR] FF - Furious Frog Server",
     "addr": "78.46.101.16",
-    "port": 10710
+    "port": 10710,
+    "removed": 1797233912
   },
   {
     "name": "WAR - Events",
@@ -1033,6 +1031,11 @@
     "name": "Blueberry Town [NEW PLAYERS WELCOME] | SEEDING 7D VIP",
     "addr": "83.223.207.104",
     "port": 28400
+  },
+  {
+    "name": "GHOST DIVISON ''All LEVELS DRAFT'' [ENG]",
+    "addr": "83.223.207.104",
+    "port": 28600
   },
   {
     "name": "[TAW] EU SERVER | CASUAL SERVER | DISCORD.GG/TAWHLL",
@@ -1133,12 +1136,6 @@
     "name": "[LATAM] 王 360 | El Olimpo | 360hll.com.ar",
     "addr": "89.39.161.244",
     "port": 7867
-  },
-  {
-    "name": "彡 MIB 彡 Primeiros 55 players = VIP (BRASIL)",
-    "addr": "89.39.161.244",
-    "port": 7877,
-    "removed": 1796588252
   },
   {
     "name": "[LATAM] Hagamos Garris ★ RONIN CAMPEÓN LATAM ★ RECLUTANDO",
