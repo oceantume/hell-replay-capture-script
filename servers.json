@@ -265,7 +265,8 @@
   {
     "name": "Hosted by GTXGaming.co.uk",
     "addr": "185.206.148.204",
-    "port": 9075
+    "port": 9075,
+    "removed": 1797465340
   },
   {
     "name": "[13SNC]'s Special Needs Server",
@@ -470,7 +471,7 @@
     "port": 7817
   },
   {
-    "name": "! ! !GERMAN BATTLEGROUND #2 | COMEBACK | GBG-HLL.COM | GER ENG",
+    "name": "! ! !GERMAN BATTLEGROUND STM | GBG-HLL.COM | GER ENG",
     "addr": "208.115.226.4",
     "port": 7777
   },
@@ -604,6 +605,11 @@
     "name": "[L9] The Loyal Nine |#1| L9Clan.com/discord",
     "addr": "40.27.41.16",
     "port": 7777
+  },
+  {
+    "name": "TBB Whiff City",
+    "addr": "40.27.41.22",
+    "port": 7787
   },
   {
     "name": "(IC) Offensive Heaven | US Central #1 Dallas | discord.gg/icoh",
@@ -1068,7 +1074,8 @@
   {
     "name": "GHOST DIVISON ''All LEVELS DRAFT'' [ENG]",
     "addr": "83.223.207.104",
-    "port": 28600
+    "port": 28600,
+    "removed": 1797465340
   },
   {
     "name": "[TAW] EU SERVER | CASUAL SERVER | DISCORD.GG/TAWHLL",
