@@ -37,8 +37,7 @@
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | HLL",
     "addr": "135.181.165.173",
-    "port": 8982,
-    "removed": 1797400204
+    "port": 8982
   },
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | Private&E",
@@ -112,20 +111,44 @@
     "port": 28000
   },
   {
+    "name": "QA Testing - EU #11",
+    "addr": "176.57.134.30",
+    "port": 28100
+  },
+  {
     "name": "HLL Dev Team 1",
     "addr": "176.57.134.30",
     "port": 28200
   },
   {
+    "name": "QA Testing - EU #16",
+    "addr": "176.57.134.30",
+    "port": 28500
+  },
+  {
     "name": "HLL Official - Europe #01",
     "addr": "176.57.134.30",
-    "port": 28600,
-    "removed": 1797400204
+    "port": 28600
+  },
+  {
+    "name": "DevQA - EU #04",
+    "addr": "176.57.134.62",
+    "port": 28000
   },
   {
     "name": "QA Testing - EU #03",
     "addr": "176.57.134.62",
     "port": 28100
+  },
+  {
+    "name": "QA Testing - EU #17",
+    "addr": "176.57.134.62",
+    "port": 28500
+  },
+  {
+    "name": "QA Testing - EU #12",
+    "addr": "176.57.134.62",
+    "port": 28600
   },
   {
     "name": "[DD] Devil Dogs Europe #2 [EVENT SERVER] | DDclan.org",
@@ -171,13 +194,17 @@
   {
     "name": "Team17 CERT",
     "addr": "176.57.168.38",
-    "port": 28500,
-    "removed": 1797328626
+    "port": 28500
   },
   {
     "name": "DevQA - EU #02",
     "addr": "176.57.169.108",
     "port": 28200
+  },
+  {
+    "name": "QA Testing - EU #15",
+    "addr": "176.57.169.108",
+    "port": 28400
   },
   {
     "name": "QA Testing - EU #04",
@@ -269,8 +296,7 @@
   {
     "name": "[FD] - Public Server | [RUS]",
     "addr": "185.70.107.12",
-    "port": 8530,
-    "removed": 1797328626
+    "port": 8530
   },
   {
     "name": "#1 | HLL-FRONTLINE.DK | NEW PLAYERS WELCOME | DANMARK",
@@ -505,7 +531,7 @@
     "port": 8772
   },
   {
-    "name": "! ! !GERMAN BATTLEGROUND #1 | LAKE BALATON 24/7 | GBG-HLL.COM |",
+    "name": "! ! !GERMAN BATTLEGROUND #1 | LOW PING | GBG-HLL.COM | GER ENG",
     "addr": "38.129.4.50",
     "port": 7807
   },
@@ -669,12 +695,18 @@
   {
     "name": "HLL Official - US West #02",
     "addr": "45.137.246.13",
-    "port": 28400
+    "port": 28400,
+    "removed": 1797440360
   },
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
     "port": 28500
+  },
+  {
+    "name": "QA Testing - US #14",
+    "addr": "45.137.247.33",
+    "port": 28000
   },
   {
     "name": "QA Testing - US East #09",
@@ -840,6 +872,11 @@
     "port": 7777
   },
   {
+    "name": "OCE US West Events Server",
+    "addr": "64.31.36.106",
+    "port": 7777
+  },
+  {
     "name": "#2 [ESP] - DIV33.es Oficial - Español / Spanish",
     "addr": "64.31.4.170",
     "port": 7777
@@ -995,7 +1032,8 @@
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300
+    "port": 28300,
+    "removed": 1797440360
   },
   {
     "name": "HLL Official - Asia #04",
