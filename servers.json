@@ -12,7 +12,8 @@
   {
     "name": "BigD.com.au AU#1 | Map Voting | discord.gg/bigd",
     "addr": "103.193.80.26",
-    "port": 7807
+    "port": 7807,
+    "removed": 1797530740
   },
   {
     "name": "NEW GARRYBUSTERS | WARFARE | META MAPS | discord.gg/newgbi",
@@ -50,7 +51,7 @@
     "port": 7777
   },
   {
-    "name": "⑤︱THE CIRCLE #5︱OFFENSIVE︱NEW PLAYERS WELCOME︱DISCORD",
+    "name": "⑤︱THE CIRCLE #5︱OFFENSIVE︱NEW PLAYERS WELCOME",
     "addr": "139.28.17.146",
     "port": 7777
   },
@@ -629,12 +630,6 @@
     "port": 7777
   },
   {
-    "name": "Tonkies Offensive | 24/7 Offensive Only US West",
-    "addr": "40.27.44.10",
-    "port": 7777,
-    "removed": 1796911826
-  },
-  {
     "name": "EASY Company | New Players Welcome | DISCORD.GG/EASYCOMPANY | Q",
     "addr": "40.27.44.11",
     "port": 7777
@@ -708,13 +703,13 @@
   {
     "name": "HLL Official - US West #02",
     "addr": "45.137.246.13",
-    "port": 28400,
-    "removed": 1797440360
+    "port": 28400
   },
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500
+    "port": 28500,
+    "removed": 1797530740
   },
   {
     "name": "QA Testing - US #14",
@@ -913,19 +908,12 @@
   {
     "name": "RGN #1 -Miami- Powered by QONZER | discord.gg/RadicalGaming",
     "addr": "64.31.40.204",
-    "port": 7777,
-    "removed": 1797511649
+    "port": 7777
   },
   {
     "name": "team17 | Comp Pub | NY",
     "addr": "64.31.58.60",
     "port": 7777
-  },
-  {
-    "name": "Bad Intentions - Event [US EAST]",
-    "addr": "64.31.59.78",
-    "port": 7777,
-    "removed": 1796911826
   },
   {
     "name": "RGN #2 -LA- Powered by QONZER | discord.gg/RadicalGaming",
@@ -1052,8 +1040,7 @@
   {
     "name": "HLL Official - Asia #04",
     "addr": "83.223.197.89",
-    "port": 28200,
-    "removed": 1797511649
+    "port": 28200
   },
   {
     "name": "HLL Official - Asia #03",
@@ -1205,7 +1192,8 @@
   {
     "name": "[LATAM/ESP] HELL FISH COMPANY! 3 DIAS DE VIP GRATIS POR SEMILLA",
     "addr": "89.39.161.89",
-    "port": 7797
+    "port": 7797,
+    "removed": 1797530740
   },
   {
     "name": "[LATAM/ESP] Asado & Vino Latencia GOD +20lvl |3 dias VIP SEED|B",
@@ -1248,7 +1236,7 @@
     "port": 28200
   },
   {
-    "name": "⑥︱ THE CIRCLE #6︱WARFARE︱DISCORD.GG/THE-CIRCLE",
+    "name": "⑥︱ THE CIRCLE #6︱WARFARE",
     "addr": "95.135.0.15",
     "port": 7777
   },
@@ -1288,12 +1276,6 @@
     "port": 7777
   },
   {
-    "name": "! ! !GERMAN BATTLEGROUND #1 | LOW PING | GBG-HLL.COM | GER ENG",
-    "addr": "95.135.1.18",
-    "port": 7777,
-    "removed": 1796911826
-  },
-  {
     "name": "[GER] 100.Jäger-Division | Mikrofon & deutsche Sprache erforde",
     "addr": "95.135.1.19",
     "port": 7777
@@ -1319,12 +1301,12 @@
     "port": 7777
   },
   {
-    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+/50+ 15:00+/75+ 18:00–2",
+    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 75+",
     "addr": "95.135.1.33",
     "port": 7777
   },
   {
-    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+ 12:00–22:00 CEST︱",
+    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+ 12:00–22:00 CEST",
     "addr": "95.135.1.35",
     "port": 7777
   },
