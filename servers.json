@@ -244,12 +244,6 @@
     "port": 28400
   },
   {
-    "name": "DSS Casual Camp #1 - Warfare Dutch/English [New players welcome",
-    "addr": "176.57.171.38",
-    "port": 28300,
-    "removed": 1796979899
-  },
-  {
     "name": "Hell let loose (EU) Server by g-portal.com",
     "addr": "176.57.174.211",
     "port": 28100
@@ -725,8 +719,7 @@
   {
     "name": "HLL Official - US East #01",
     "addr": "45.137.247.33",
-    "port": 28700,
-    "removed": 1797511649
+    "port": 28700
   },
   {
     "name": "HLL Official - US East #02",
@@ -741,12 +734,14 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600
+    "port": 28600,
+    "removed": 1797596766
   },
   {
     "name": "[FR] LEGION XIII | Entraînement | discord.gg/legiontreize",
     "addr": "45.143.199.235",
-    "port": 10710
+    "port": 10710,
+    "removed": 1797596766
   },
   {
     "name": "Objective First Official [ENG] | Voice Comms and Teamwork Manda",
@@ -1240,7 +1235,7 @@
     "port": 7777
   },
   {
-    "name": "①︱THE CIRCLE #1︱EVENTS JUNIORS︱DISCORD.GG/THE-CIRCLE",
+    "name": "①︱THE CIRCLE #1︱EVENTS JUNIORS",
     "addr": "95.135.0.15",
     "port": 7787
   },
