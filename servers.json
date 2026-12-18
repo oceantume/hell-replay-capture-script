@@ -298,8 +298,7 @@
   {
     "name": "[FD] - Public Server | [RUS]",
     "addr": "185.70.107.12",
-    "port": 8530,
-    "removed": 1797569880
+    "port": 8530
   },
   {
     "name": "#1 | HLL-FRONTLINE.DK | NEW PLAYERS WELCOME | DANMARK",
@@ -388,6 +387,11 @@
     "removed": 1797054103
   },
   {
+    "name": "nitrado.net gameserver LH70RJR0",
+    "addr": "195.82.158.186",
+    "port": 20800
+  },
+  {
     "name": "[13SNC]'s Daycare Services",
     "addr": "198.244.177.7",
     "port": 9075
@@ -473,7 +477,7 @@
     "port": 7817
   },
   {
-    "name": "! ! !GERMAN BATTLEGROUND 2 | CASUALTY CLUB | GBG-HLL.COM | GER ",
+    "name": "! ! !GERMAN BATTLEGROUND #2 | CASUALTY CLUB | GBG-HLL.COM | GER",
     "addr": "208.115.226.4",
     "port": 7777
   },
@@ -702,8 +706,7 @@
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500,
-    "removed": 1797530740
+    "port": 28500
   },
   {
     "name": "QA Testing - US #14",
@@ -1295,12 +1298,12 @@
     "port": 7777
   },
   {
-    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
+    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 75+",
     "addr": "95.135.1.33",
     "port": 7777
   },
   {
-    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+ 12:00–22:00 CEST",
+    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+",
     "addr": "95.135.1.35",
     "port": 7777
   },
