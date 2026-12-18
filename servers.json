@@ -304,7 +304,8 @@
   {
     "name": "[FD] - Public Server | [RUS]",
     "addr": "185.70.107.12",
-    "port": 8530
+    "port": 8530,
+    "removed": 1797569880
   },
   {
     "name": "#1 | HLL-FRONTLINE.DK | NEW PLAYERS WELCOME | DANMARK",
@@ -1191,8 +1192,7 @@
   {
     "name": "[LATAM/ESP] HELL FISH COMPANY! 3 DIAS DE VIP GRATIS POR SEMILLA",
     "addr": "89.39.161.89",
-    "port": 7797,
-    "removed": 1797530740
+    "port": 7797
   },
   {
     "name": "[LATAM/ESP] Asado & Vino Latencia GOD +20lvl |3 dias VIP SEED|B",
@@ -1300,7 +1300,7 @@
     "port": 7777
   },
   {
-    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 50+",
+    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
     "addr": "95.135.1.33",
     "port": 7777
   },
