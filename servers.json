@@ -82,8 +82,12 @@
   {
     "name": "[MAIN] QA Testing - EU #05",
     "addr": "149.102.158.161",
-    "port": 28300,
-    "removed": 1797485818
+    "port": 28300
+  },
+  {
+    "name": "[XBOX] QA Testing - UK #07",
+    "addr": "149.102.158.161",
+    "port": 28600
   },
   {
     "name": "A Qonzer Server Is Born!",
@@ -114,8 +118,7 @@
   {
     "name": "QA Testing - EU #02",
     "addr": "176.57.134.30",
-    "port": 28000,
-    "removed": 1797485818
+    "port": 28000
   },
   {
     "name": "QA Testing - EU #11",
@@ -145,8 +148,7 @@
   {
     "name": "QA Testing - EU #03",
     "addr": "176.57.134.62",
-    "port": 28100,
-    "removed": 1797485818
+    "port": 28100
   },
   {
     "name": "QA Testing - EU #17",
@@ -195,22 +197,29 @@
     "removed": 1797328626
   },
   {
+    "name": "QA Testing - EU #13",
+    "addr": "176.57.168.38",
+    "port": 28000
+  },
+  {
     "name": "QA Testing - EU #01",
     "addr": "176.57.168.38",
-    "port": 28100,
-    "removed": 1797485818
+    "port": 28100
   },
   {
     "name": "Team17 CERT",
     "addr": "176.57.168.38",
-    "port": 28500,
-    "removed": 1797485818
+    "port": 28500
+  },
+  {
+    "name": "QA Testing - EU #10",
+    "addr": "176.57.169.108",
+    "port": 28100
   },
   {
     "name": "DevQA - EU #02",
     "addr": "176.57.169.108",
-    "port": 28200,
-    "removed": 1797485818
+    "port": 28200
   },
   {
     "name": "QA Testing - EU #15",
@@ -220,8 +229,7 @@
   {
     "name": "QA Testing - EU #04",
     "addr": "176.57.169.108",
-    "port": 28500,
-    "removed": 1797485818
+    "port": 28500
   },
   {
     "name": "DevQA - EU #01",
@@ -384,12 +392,6 @@
     "name": "Q's Qonzer.com | Event Server | Italy",
     "addr": "194.180.207.89",
     "port": 7777
-  },
-  {
-    "name": "nitrado.net gameserver qKeG_Loh",
-    "addr": "195.82.158.186",
-    "port": 20500,
-    "removed": 1797054103
   },
   {
     "name": "nitrado.net gameserver LH70RJR0",
@@ -645,7 +647,8 @@
   {
     "name": "[Merc] US West | Discord.gg/m3rc",
     "addr": "40.27.44.13",
-    "port": 7777
+    "port": 7777,
+    "removed": 1797680935
   },
   {
     "name": "I Love Playing Apex",
@@ -705,8 +708,7 @@
   {
     "name": "QA Testing - US West #06",
     "addr": "45.137.246.13",
-    "port": 28300,
-    "removed": 1797233912
+    "port": 28300
   },
   {
     "name": "HLL Official - US West #02",
@@ -726,8 +728,7 @@
   {
     "name": "QA Testing - US East #09",
     "addr": "45.137.247.33",
-    "port": 28200,
-    "removed": 1797233912
+    "port": 28200
   },
   {
     "name": "HLL Official - US East #01",
@@ -747,8 +748,7 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600,
-    "removed": 1797596766
+    "port": 28600
   },
   {
     "name": "[FR] LEGION XIII | Entraînement | discord.gg/legiontreize",
@@ -931,7 +931,8 @@
   {
     "name": "Chimera | Us West | Comp and Training | discord.gg/CHMA",
     "addr": "64.31.61.92",
-    "port": 7777
+    "port": 7777,
+    "removed": 1797680935
   },
   {
     "name": "♤CtrlAlt-Defeat NA2 Veteran Server",
