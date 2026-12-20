@@ -98,12 +98,6 @@
     "port": 7807
   },
   {
-    "name": "[DEV] PZJR - Michał",
-    "addr": "149.86.227.181",
-    "port": 7777,
-    "removed": 1797166886
-  },
-  {
     "name": "CN/FJ细雨清风の无规则薯条冲突服Q1095121730",
     "addr": "154.45.251.74",
     "port": 7777
@@ -270,7 +264,8 @@
   {
     "name": "CHM3 Server",
     "addr": "176.57.171.158",
-    "port": 28000
+    "port": 28000,
+    "removed": 1797786486
   },
   {
     "name": "Hell let loose (EU) Server by g-portal.com",
@@ -731,8 +726,7 @@
   {
     "name": "HLL Official - US West #02",
     "addr": "45.137.246.13",
-    "port": 28400,
-    "removed": 1797699179
+    "port": 28400
   },
   {
     "name": "HLL Official - US West #01",
@@ -1064,7 +1058,8 @@
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300
+    "port": 28300,
+    "removed": 1797786486
   },
   {
     "name": "HLL Official - Asia #04",
@@ -1329,12 +1324,12 @@
     "port": 7777
   },
   {
-    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
+    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 50+",
     "addr": "95.135.1.33",
     "port": 7777
   },
   {
-    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+",
+    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 50+",
     "addr": "95.135.1.35",
     "port": 7777
   },
