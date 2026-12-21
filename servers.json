@@ -181,8 +181,7 @@
   {
     "name": "PL/ENG ♦ PZJR Polski Serwer #2 ♦ Votemap",
     "addr": "176.57.168.253",
-    "port": 28200,
-    "removed": 1797829739
+    "port": 28200
   },
   {
     "name": "KRIEG - CZ/SK/EU - krieghll.cz",
@@ -204,8 +203,7 @@
   {
     "name": "QA Testing - EU #01",
     "addr": "176.57.168.38",
-    "port": 28100,
-    "removed": 1797741625
+    "port": 28100
   },
   {
     "name": "Team17 CERT",
@@ -653,7 +651,8 @@
   {
     "name": "Pure Invasion | 24/7 Offensive | Discord.gg/pureinvasion",
     "addr": "40.27.44.12",
-    "port": 7777
+    "port": 7777,
+    "removed": 1797864703
   },
   {
     "name": "[Merc] US West | Discord.gg/m3rc",
