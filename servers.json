@@ -170,7 +170,7 @@
     "port": 28000
   },
   {
-    "name": "PL/ENG ♦ PZJR Polski Serwer #4 ♦ Event",
+    "name": "PL/ENG ♦ PZJR Polski Serwer #3 ♦ Votemap",
     "addr": "176.57.168.251",
     "port": 28100
   },
@@ -491,7 +491,8 @@
   {
     "name": "Hier entsteht dein neuer Lieblingsserver <3",
     "addr": "208.115.226.5",
-    "port": 7777
+    "port": 7777,
+    "removed": 1797980088
   },
   {
     "name": "[GER] Fliesentisch-Veteranen Event | BFTB |",
