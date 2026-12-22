@@ -651,8 +651,7 @@
   {
     "name": "Pure Invasion | 24/7 Offensive | Discord.gg/pureinvasion",
     "addr": "40.27.44.12",
-    "port": 7777,
-    "removed": 1797864703
+    "port": 7777
   },
   {
     "name": "[Merc] US West | Discord.gg/m3rc",
@@ -817,8 +816,7 @@
   {
     "name": "[PL/ENG] Genewskie Bingo • VIP for Seeding • Votemap",
     "addr": "54.36.173.226",
-    "port": 8530,
-    "removed": 1797741625
+    "port": 8530
   },
   {
     "name": "[BR1] Big Red One Gaming - discord.gg/br1",
@@ -1062,13 +1060,13 @@
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300,
-    "removed": 1797786486
+    "port": 28300
   },
   {
     "name": "HLL Official - Asia #04",
     "addr": "83.223.197.89",
-    "port": 28200
+    "port": 28200,
+    "removed": 1797898801
   },
   {
     "name": "HLL Official - Asia #03",
@@ -1253,12 +1251,17 @@
     "port": 7797
   },
   {
+    "name": "DeeVee's Practice Range",
+    "addr": "92.118.19.46",
+    "port": 7777
+  },
+  {
     "name": "Dubs Dawghouse",
     "addr": "92.118.19.74",
     "port": 7787
   },
   {
-    "name": "Lake Balaton 24/7 ~ (DSM) ~ Don't Shoot the Medic's US West Ser",
+    "name": "(DSM) ~ Don't Shoot the Medic's US West Server-New Players Welc",
     "addr": "94.250.218.33",
     "port": 28200
   },
