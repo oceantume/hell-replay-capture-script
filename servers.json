@@ -42,8 +42,7 @@
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | HLL",
     "addr": "135.181.165.173",
-    "port": 8982,
-    "removed": 1797922429
+    "port": 8982
   },
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | Private&E",
@@ -178,7 +177,8 @@
   {
     "name": "[GER] Sterziks Bahnhofsviertel | Für Casuals",
     "addr": "176.57.168.252",
-    "port": 28000
+    "port": 28000,
+    "removed": 1797951048
   },
   {
     "name": "PL/ENG ♦ PZJR Polski Serwer #2 ♦ Votemap",
@@ -189,12 +189,6 @@
     "name": "KRIEG - CZ/SK/EU - krieghll.cz",
     "addr": "176.57.168.254",
     "port": 28100
-  },
-  {
-    "name": "Hell let loose (EU) Server by g-portal.com",
-    "addr": "176.57.168.254",
-    "port": 28300,
-    "removed": 1797328626
   },
   {
     "name": "QA Testing - EU #13",
@@ -297,12 +291,6 @@
     "name": "[13SNC]'s Special Needs Server",
     "addr": "185.216.144.75",
     "port": 11255
-  },
-  {
-    "name": "BAKER SIX | UK Warfare | New Players Welcome",
-    "addr": "185.216.144.75",
-    "port": 8530,
-    "removed": 1797328626
   },
   {
     "name": "daddydave",
@@ -498,6 +486,11 @@
   {
     "name": "! ! !GERMAN BATTLEGROUND #2 | CASUALTY CLUB | GBG-HLL.COM | GER",
     "addr": "208.115.226.4",
+    "port": 7777
+  },
+  {
+    "name": "Hier entsteht dein neuer Lieblingsserver <3",
+    "addr": "208.115.226.5",
     "port": 7777
   },
   {
@@ -796,12 +789,6 @@
     "port": 9075
   },
   {
-    "name": "3PARA OFFICIAL | AUSTRALIA | discord.gg/3para",
-    "addr": "51.161.197.24",
-    "port": 9620,
-    "removed": 1797328626
-  },
-  {
     "name": "[GER] [LwJg46] Bierstube",
     "addr": "51.77.66.51",
     "port": 9075
@@ -850,12 +837,6 @@
     "name": "[LATAM/ESP] Clan PK | Reclutando | VIP PRIMEROS 40 POR SEED.",
     "addr": "64.20.50.186",
     "port": 8530
-  },
-  {
-    "name": "VETERANSRADIO.CA | NOOB FRIENDLY | REAL-TIME STATS | CHICAGO | ",
-    "addr": "64.31.18.226",
-    "port": 7777,
-    "removed": 1797328626
   },
   {
     "name": "hll Server",
@@ -1178,12 +1159,6 @@
     "port": 7837
   },
   {
-    "name": "EVENTOS DELTA CORPS",
-    "addr": "89.39.161.244",
-    "port": 7777,
-    "removed": 1797328626
-  },
-  {
     "name": "[CAV] CAVEIRAS BRASIL #5 | Treinos | Eventos | discord.gg/cavei",
     "addr": "89.39.161.244",
     "port": 7787
@@ -1256,7 +1231,8 @@
   {
     "name": "DeeVee's Practice Range",
     "addr": "92.118.19.46",
-    "port": 7777
+    "port": 7777,
+    "removed": 1797951048
   },
   {
     "name": "Dubs Dawghouse",
@@ -1291,8 +1267,7 @@
   {
     "name": "POWERBITS GAMETEAM HLL #1 | LOW PING | PBSGAMETEAM.COM",
     "addr": "95.135.0.2",
-    "port": 7777,
-    "removed": 1797922429
+    "port": 7777
   },
   {
     "name": "POWERBITS GAMETEAM EVENT | LOW PING | PBSGAMETEAM.COM",
