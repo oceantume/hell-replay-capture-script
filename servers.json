@@ -543,8 +543,7 @@
   {
     "name": "[GER] Omen Match Server #1",
     "addr": "208.115.251.117",
-    "port": 7787,
-    "removed": 1797400204
+    "port": 7787
   },
   {
     "name": "-=GGG=- Gents Gone Gaming https://discord.gg/AnTzBprJMC",
@@ -747,7 +746,8 @@
   {
     "name": "HLL Official - US East #02",
     "addr": "45.137.247.5",
-    "port": 28000
+    "port": 28000,
+    "removed": 1798032653
   },
   {
     "name": "HLL Playtest Server - US #01",
@@ -1011,12 +1011,6 @@
     "name": "CGT Server - PL/ENG NEW MODE CONQUEST ONLY, 3 day VIP for SEED",
     "addr": "78.46.101.16",
     "port": 10165
-  },
-  {
-    "name": "[FR] FF - Furious Frog Server",
-    "addr": "78.46.101.16",
-    "port": 10710,
-    "removed": 1797400204
   },
   {
     "name": "WAR - Events",
