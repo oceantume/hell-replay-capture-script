@@ -135,13 +135,13 @@
   {
     "name": "HLL Official - Europe #01",
     "addr": "176.57.134.30",
-    "port": 28600,
-    "removed": 1797922429
+    "port": 28600
   },
   {
     "name": "DevQA - EU #04",
     "addr": "176.57.134.62",
-    "port": 28000
+    "port": 28000,
+    "removed": 1798004683
   },
   {
     "name": "QA Testing - EU #03",
@@ -233,7 +233,8 @@
   {
     "name": "DevQA - EU #01",
     "addr": "176.57.169.108",
-    "port": 28600
+    "port": 28600,
+    "removed": 1798004683
   },
   {
     "name": "HLL Official - Europe #02",
@@ -1232,8 +1233,7 @@
   {
     "name": "DeeVee's Practice Range",
     "addr": "92.118.19.46",
-    "port": 7777,
-    "removed": 1797951048
+    "port": 7777
   },
   {
     "name": "Dubs Dawghouse",
