@@ -177,10 +177,9 @@
     "port": 28100
   },
   {
-    "name": "[GER] Sterziks Bahnhofsviertel | Für Casuals",
+    "name": "HELVETTI",
     "addr": "176.57.168.252",
-    "port": 28000,
-    "removed": 1797951048
+    "port": 28000
   },
   {
     "name": "PL/ENG ♦ PZJR Polski Serwer #2 ♦ Votemap",
@@ -449,7 +448,8 @@
   {
     "name": "Polski Serwer | PL ※ ENG | DGM | Polski/Polish Server | New P",
     "addr": "208.115.206.38",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798119517
   },
   {
     "name": "POWERBITS GAMETEAM EXPERIMENTAL",
@@ -744,8 +744,7 @@
   {
     "name": "HLL Official - US East #02",
     "addr": "45.137.247.5",
-    "port": 28000,
-    "removed": 1798032653
+    "port": 28000
   },
   {
     "name": "HLL Playtest Server - US #01",
@@ -884,7 +883,7 @@
     "port": 7777
   },
   {
-    "name": "OCE US West Events Server",
+    "name": "OCE USWEST Events Server",
     "addr": "64.31.36.106",
     "port": 7777
   },
@@ -1009,6 +1008,11 @@
     "name": "CGT Server - PL/ENG NEW MODE CONQUEST ONLY, 3 day VIP for SEED",
     "addr": "78.46.101.16",
     "port": 10165
+  },
+  {
+    "name": "[FR] FF - Furious Frog Server",
+    "addr": "78.46.101.16",
+    "port": 10710
   },
   {
     "name": "WAR - Events",
