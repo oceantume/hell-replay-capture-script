@@ -42,8 +42,7 @@
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | HLL",
     "addr": "135.181.165.173",
-    "port": 8982,
-    "removed": 1798091266
+    "port": 8982
   },
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | Private&E",
@@ -255,8 +254,7 @@
   {
     "name": "[GER] Sandkasten der 106. Panzerbrigade | discord.gg/106hll",
     "addr": "176.57.171.140",
-    "port": 28400,
-    "removed": 1798091266
+    "port": 28400
   },
   {
     "name": "CHM3/FR/ENG",
@@ -722,8 +720,7 @@
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500,
-    "removed": 1798065978
+    "port": 28500
   },
   {
     "name": "QA Testing - US #14",
@@ -1042,13 +1039,13 @@
   {
     "name": "HLL Official - Asia #02",
     "addr": "83.223.197.15",
-    "port": 28300
+    "port": 28300,
+    "removed": 1798152107
   },
   {
     "name": "HLL Official - Asia #04",
     "addr": "83.223.197.89",
-    "port": 28200,
-    "removed": 1797898801
+    "port": 28200
   },
   {
     "name": "HLL Official - Asia #03",
@@ -1301,12 +1298,12 @@
     "port": 7777
   },
   {
-    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
+    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 50+",
     "addr": "95.135.1.33",
     "port": 7777
   },
   {
-    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+",
+    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 50+",
     "addr": "95.135.1.35",
     "port": 7777
   },
