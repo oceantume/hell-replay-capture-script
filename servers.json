@@ -42,7 +42,8 @@
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | HLL",
     "addr": "135.181.165.173",
-    "port": 8982
+    "port": 8982,
+    "removed": 1798091266
   },
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | Private&E",
@@ -135,7 +136,8 @@
   {
     "name": "HLL Official - Europe #01",
     "addr": "176.57.134.30",
-    "port": 28600
+    "port": 28600,
+    "removed": 1798091266
   },
   {
     "name": "DevQA - EU #04",
@@ -254,7 +256,8 @@
   {
     "name": "[GER] Sandkasten der 106. Panzerbrigade | discord.gg/106hll",
     "addr": "176.57.171.140",
-    "port": 28400
+    "port": 28400,
+    "removed": 1798091266
   },
   {
     "name": "CHM3/FR/ENG",
@@ -281,12 +284,6 @@
     "name": "FR | TDA – La Tempête d'Acier - Respect des rôles – Micro",
     "addr": "178.33.122.90",
     "port": 8530
-  },
-  {
-    "name": "Hosted by GTXGaming.co.uk",
-    "addr": "185.206.148.204",
-    "port": 9075,
-    "removed": 1797465340
   },
   {
     "name": "[13SNC]'s Special Needs Server",
@@ -832,7 +829,7 @@
     "port": 7777
   },
   {
-    "name": "Mikey's Marauders / US CENTRAL / LAKE BALATON / discord.gg/mike",
+    "name": "Mikey's Marauders/US CENTRAL/LAKE BALATON/discord.gg/mikeys-mm",
     "addr": "63.143.63.83",
     "port": 7787
   },
@@ -1073,12 +1070,6 @@
     "name": "[US-MID] Blueberry Town | NEW PLAYERS WELCOME | SEEDING = VIP",
     "addr": "83.223.207.104",
     "port": 28400
-  },
-  {
-    "name": "GHOST DIVISON ''All LEVELS DRAFT'' [ENG]",
-    "addr": "83.223.207.104",
-    "port": 28600,
-    "removed": 1797465340
   },
   {
     "name": "[TAW] EU SERVER | CASUAL SERVER | DISCORD.GG/TAWHLL",
