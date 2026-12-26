@@ -52,8 +52,7 @@
   {
     "name": "POWERBITS GAMETEAM HLL #2 | LOW PING | PBSGAMETEAM.COM",
     "addr": "139.28.17.142",
-    "port": 7777,
-    "removed": 1798263224
+    "port": 7777
   },
   {
     "name": "⑤︱THE CIRCLE #5︱OFFENSIVE︱NEW PLAYERS WELCOME",
@@ -647,12 +646,6 @@
     "port": 7777
   },
   {
-    "name": "[Merc] US West | Discord.gg/m3rc",
-    "addr": "40.27.44.13",
-    "port": 7777,
-    "removed": 1797680935
-  },
-  {
     "name": "I Love Playing Apex",
     "addr": "40.27.44.15",
     "port": 7777
@@ -737,13 +730,13 @@
   {
     "name": "HLL Official - US East #01",
     "addr": "45.137.247.33",
-    "port": 28700,
-    "removed": 1798205358
+    "port": 28700
   },
   {
     "name": "HLL Official - US East #02",
     "addr": "45.137.247.5",
-    "port": 28000
+    "port": 28000,
+    "removed": 1798289262
   },
   {
     "name": "HLL Playtest Server - US #01",
@@ -833,7 +826,8 @@
   {
     "name": "[LATAM/ESP] Clan PK | Reclutando | VIP PRIMEROS 40 POR SEED.",
     "addr": "64.20.50.186",
-    "port": 8530
+    "port": 8530,
+    "removed": 1798289262
   },
   {
     "name": "hll Server",
@@ -925,12 +919,6 @@
     "name": "RGN #2 -LA- Powered by QONZER | discord.gg/RadicalGaming",
     "addr": "64.31.6.92",
     "port": 7787
-  },
-  {
-    "name": "Chimera | Us West | Comp and Training | discord.gg/CHMA",
-    "addr": "64.31.61.92",
-    "port": 7777,
-    "removed": 1797680935
   },
   {
     "name": "♤CtrlAlt-Defeat NA2 Veteran Server",
@@ -1256,8 +1244,7 @@
   {
     "name": "POWERBITS GAMETEAM HLL #1 | LOW PING | PBSGAMETEAM.COM",
     "addr": "95.135.0.2",
-    "port": 7777,
-    "removed": 1798263224
+    "port": 7777
   },
   {
     "name": "POWERBITS GAMETEAM EVENT | LOW PING | PBSGAMETEAM.COM",
@@ -1267,8 +1254,7 @@
   {
     "name": "POWERBITS GAMETEAM HLL #3 | LOW PING | PBSGAMETEAM.COM",
     "addr": "95.135.1.10",
-    "port": 7777,
-    "removed": 1798263224
+    "port": 7777
   },
   {
     "name": "PL/ENG ♦ PZJR Polski Serwer #1 ♦ Meta Maps ♦ VIP For seed",
