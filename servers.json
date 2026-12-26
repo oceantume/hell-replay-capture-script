@@ -52,7 +52,8 @@
   {
     "name": "POWERBITS GAMETEAM HLL #2 | LOW PING | PBSGAMETEAM.COM",
     "addr": "139.28.17.142",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798263224
   },
   {
     "name": "⑤︱THE CIRCLE #5︱OFFENSIVE︱NEW PLAYERS WELCOME",
@@ -755,10 +756,9 @@
     "port": 28600
   },
   {
-    "name": "GROM SERVER FOR ALL /ENG/PL/EU",
+    "name": "GROM SERVER | HELL LET LOOSE | PL/ENG/EU",
     "addr": "45.143.199.235",
-    "port": 10710,
-    "removed": 1798238506
+    "port": 10710
   },
   {
     "name": "Objective First Official [ENG] | Voice Comms and Teamwork Manda",
@@ -1256,7 +1256,8 @@
   {
     "name": "POWERBITS GAMETEAM HLL #1 | LOW PING | PBSGAMETEAM.COM",
     "addr": "95.135.0.2",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798263224
   },
   {
     "name": "POWERBITS GAMETEAM EVENT | LOW PING | PBSGAMETEAM.COM",
@@ -1266,7 +1267,8 @@
   {
     "name": "POWERBITS GAMETEAM HLL #3 | LOW PING | PBSGAMETEAM.COM",
     "addr": "95.135.1.10",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798263224
   },
   {
     "name": "PL/ENG ♦ PZJR Polski Serwer #1 ♦ Meta Maps ♦ VIP For seed",
@@ -1299,12 +1301,12 @@
     "port": 7777
   },
   {
-    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 50+",
+    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
     "addr": "95.135.1.33",
     "port": 7777
   },
   {
-    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 50+",
+    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+",
     "addr": "95.135.1.35",
     "port": 7777
   },
