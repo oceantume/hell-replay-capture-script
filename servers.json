@@ -80,18 +80,6 @@
     "port": 28400
   },
   {
-    "name": "[MAIN] QA Testing - EU #05",
-    "addr": "149.102.158.161",
-    "port": 28300,
-    "removed": 1797741625
-  },
-  {
-    "name": "[XBOX] QA Testing - UK #07",
-    "addr": "149.102.158.161",
-    "port": 28600,
-    "removed": 1797741625
-  },
-  {
     "name": "A Qonzer Server Is Born!",
     "addr": "149.202.93.27",
     "port": 7807
@@ -110,12 +98,6 @@
     "name": "[MSB] Formation Skithög | SWE/ENG | discord.gg/hs6uae8zXc",
     "addr": "157.180.8.107",
     "port": 9075
-  },
-  {
-    "name": "QA Testing - EU #02",
-    "addr": "176.57.134.30",
-    "port": 28000,
-    "removed": 1797741625
   },
   {
     "name": "QA Testing - EU #11",
@@ -142,12 +124,6 @@
     "addr": "176.57.134.62",
     "port": 28000,
     "removed": 1798004683
-  },
-  {
-    "name": "QA Testing - EU #03",
-    "addr": "176.57.134.62",
-    "port": 28100,
-    "removed": 1797741625
   },
   {
     "name": "QA Testing - EU #17",
@@ -190,44 +166,14 @@
     "port": 28100
   },
   {
-    "name": "QA Testing - EU #13",
-    "addr": "176.57.168.38",
-    "port": 28000,
-    "removed": 1797741625
-  },
-  {
     "name": "QA Testing - EU #01",
     "addr": "176.57.168.38",
     "port": 28100
   },
   {
-    "name": "Team17 CERT",
-    "addr": "176.57.168.38",
-    "port": 28500,
-    "removed": 1797741625
-  },
-  {
-    "name": "QA Testing - EU #10",
-    "addr": "176.57.169.108",
-    "port": 28100,
-    "removed": 1797741625
-  },
-  {
-    "name": "DevQA - EU #02",
-    "addr": "176.57.169.108",
-    "port": 28200,
-    "removed": 1797741625
-  },
-  {
     "name": "QA Testing - EU #15",
     "addr": "176.57.169.108",
     "port": 28400
-  },
-  {
-    "name": "QA Testing - EU #04",
-    "addr": "176.57.169.108",
-    "port": 28500,
-    "removed": 1797741625
   },
   {
     "name": "DevQA - EU #01",
@@ -288,7 +234,8 @@
   {
     "name": "[RUS] EG Русский CEPBEP|Russian[LVL10+] | eghll.ru",
     "addr": "185.70.107.12",
-    "port": 10165
+    "port": 10165,
+    "removed": 1798349062
   },
   {
     "name": "EG Event server",
@@ -695,12 +642,6 @@
     "port": 7777
   },
   {
-    "name": "QA Testing - US West #06",
-    "addr": "45.137.246.13",
-    "port": 28300,
-    "removed": 1797741625
-  },
-  {
     "name": "HLL Official - US West #02",
     "addr": "45.137.246.13",
     "port": 28400
@@ -714,12 +655,6 @@
     "name": "QA Testing - US #14",
     "addr": "45.137.247.33",
     "port": 28000
-  },
-  {
-    "name": "QA Testing - US East #09",
-    "addr": "45.137.247.33",
-    "port": 28200,
-    "removed": 1797741625
   },
   {
     "name": "HLL Official - US East #01",
@@ -889,7 +824,7 @@
     "port": 7787
   },
   {
-    "name": "[LATAM/MX/CO/AR/CL] [ESP] | Guerra Total",
+    "name": "[LATAM/MX/CO/AR/CL] [ESP] | Guerra Total | VIP Gratis",
     "addr": "64.31.40.202",
     "port": 7777
   },
@@ -912,6 +847,11 @@
   {
     "name": "team17 | Comp Pub | NY",
     "addr": "64.31.58.60",
+    "port": 7777
+  },
+  {
+    "name": "Chimera | Us West | Comp and Training | discord.gg/CHMA",
+    "addr": "64.31.6.91",
     "port": 7777
   },
   {
@@ -1285,12 +1225,12 @@
     "port": 7777
   },
   {
-    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 50+",
+    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
     "addr": "95.135.1.33",
     "port": 7777
   },
   {
-    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 50+",
+    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+",
     "addr": "95.135.1.35",
     "port": 7777
   },
