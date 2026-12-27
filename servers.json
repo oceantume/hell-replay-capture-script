@@ -62,7 +62,8 @@
   {
     "name": "[TGL] TheGulagLounge.com | Sponsored by Aether",
     "addr": "139.28.17.149",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798376320
   },
   {
     "name": "[GER] CKO | Chaoskommando MIC-Pflicht German",
@@ -192,7 +193,7 @@
     "port": 28100
   },
   {
-    "name": "Dutch Let Loose [DLL] ENG/NL OFFENSIVE -=NEW MAP=-",
+    "name": "Dutch Let Loose [DLL] ENG/NL OFFENSIVE DISCORD.GG/DUTCHLETLOOSE",
     "addr": "176.57.169.115",
     "port": 28200
   },
@@ -234,8 +235,7 @@
   {
     "name": "[RUS] EG Русский CEPBEP|Russian[LVL10+] | eghll.ru",
     "addr": "185.70.107.12",
-    "port": 10165,
-    "removed": 1798349062
+    "port": 10165
   },
   {
     "name": "EG Event server",
@@ -664,8 +664,7 @@
   {
     "name": "HLL Official - US East #02",
     "addr": "45.137.247.5",
-    "port": 28000,
-    "removed": 1798289262
+    "port": 28000
   },
   {
     "name": "HLL Playtest Server - US #01",
@@ -1102,7 +1101,8 @@
   {
     "name": "[LATAM/ESP] Cruz de Hierro",
     "addr": "89.39.161.89",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798376320
   },
   {
     "name": "Academia de Guerra - 7DL",
