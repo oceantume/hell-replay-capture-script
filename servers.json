@@ -200,7 +200,8 @@
   {
     "name": "[GER] Sandkasten der 106. Panzerbrigade | discord.gg/106hll",
     "addr": "176.57.171.140",
-    "port": 28400
+    "port": 28400,
+    "removed": 1798437213
   },
   {
     "name": "CHM3/FR/ENG",
@@ -240,7 +241,8 @@
   {
     "name": "EG Event server",
     "addr": "185.70.107.12",
-    "port": 11255
+    "port": 11255,
+    "removed": 1798437213
   },
   {
     "name": "[FD] - Public Server | [RUS]",
@@ -442,7 +444,7 @@
     "port": 7807
   },
   {
-    "name": "The Old Breed [TOB] | Mil-Sim | Recruiting All",
+    "name": "The Old Breed [TOB] | Recruiting All | http://gg.tobclan.com/",
     "addr": "208.115.246.162",
     "port": 7777
   },
@@ -839,12 +841,6 @@
     "port": 7777
   },
   {
-    "name": "Another Qonzer.com server is born!",
-    "addr": "64.31.58.59",
-    "port": 7777,
-    "removed": 1797829739
-  },
-  {
     "name": "team17 | Comp Pub | NY",
     "addr": "64.31.58.60",
     "port": 7777
@@ -1227,12 +1223,12 @@
     "port": 7777
   },
   {
-    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 50+",
+    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
     "addr": "95.135.1.33",
     "port": 7777
   },
   {
-    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 50+",
+    "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+",
     "addr": "95.135.1.35",
     "port": 7777
   },
