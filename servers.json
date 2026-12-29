@@ -83,7 +83,8 @@
   {
     "name": "A Qonzer Server Is Born!",
     "addr": "149.202.93.27",
-    "port": 7807
+    "port": 7807,
+    "removed": 1798586597
   },
   {
     "name": "CN/FJ细雨清风の无规则薯条冲突服Q1095121730",
@@ -203,7 +204,7 @@
     "port": 28400
   },
   {
-    "name": "CHM3/FR/ENG",
+    "name": "CHM3 FR/ENG",
     "addr": "176.57.171.158",
     "port": 28000
   },
@@ -418,12 +419,6 @@
     "name": "! ! !GERMAN BATTLEGROUND #2 | CASUALTY CLUB | GBG-HLL.COM | GER",
     "addr": "208.115.226.4",
     "port": 7777
-  },
-  {
-    "name": "Hier entsteht dein neuer Lieblingsserver <3",
-    "addr": "208.115.226.5",
-    "port": 7777,
-    "removed": 1797980088
   },
   {
     "name": "[GER] Fliesentisch-Veteranen Event | BFTB |",
@@ -924,6 +919,11 @@
     "name": "[CAV] CAVEIRAS BRASIL #2 | https://cavhll.com.br |",
     "addr": "78.111.102.94",
     "port": 7867
+  },
+  {
+    "name": "Marram - Brasil - UltraIA.dev",
+    "addr": "78.111.102.94",
+    "port": 7877
   },
   {
     "name": "CGT Server - PL/ENG NEW MODE CONQUEST ONLY, 3 day VIP for SEED",
