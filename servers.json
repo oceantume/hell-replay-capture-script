@@ -218,7 +218,7 @@
     "port": 28300
   },
   {
-    "name": "FR | TDA – La Tempête d'Acier - Respect des rôles – Micro",
+    "name": "FR | TDA | Ici on joue vraiment à Hell Let Loose !",
     "addr": "178.33.122.90",
     "port": 8530
   },
@@ -327,12 +327,6 @@
     "name": "Q's Qonzer.com | Event Server | Italy",
     "addr": "194.180.207.89",
     "port": 7777
-  },
-  {
-    "name": "nitrado.net gameserver LH70RJR0",
-    "addr": "195.82.158.186",
-    "port": 20800,
-    "removed": 1797922429
   },
   {
     "name": "[13SNC]'s Daycare Services",
@@ -559,7 +553,8 @@
   {
     "name": "[L9] The Loyal Nine |#1| L9Clan.com/discord",
     "addr": "40.27.41.16",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798555899
   },
   {
     "name": "Blue",
@@ -649,8 +644,7 @@
   {
     "name": "HLL Official - US West #01",
     "addr": "45.137.246.13",
-    "port": 28500,
-    "removed": 1798474297
+    "port": 28500
   },
   {
     "name": "QA Testing - US #14",
@@ -665,7 +659,8 @@
   {
     "name": "HLL Official - US East #02",
     "addr": "45.137.247.5",
-    "port": 28000
+    "port": 28000,
+    "removed": 1798555899
   },
   {
     "name": "HLL Playtest Server - US #01",
@@ -675,7 +670,8 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600
+    "port": 28600,
+    "removed": 1798555899
   },
   {
     "name": "Polski/Polish Server Grom | Hell Let Loose | PL/ENG",
@@ -1148,8 +1144,7 @@
   {
     "name": "DeeVee's Practice Range",
     "addr": "92.118.19.46",
-    "port": 7777,
-    "removed": 1798508535
+    "port": 7777
   },
   {
     "name": "Dubs Dawghouse",
