@@ -119,13 +119,8 @@
   {
     "name": "HLL Official - Europe #01",
     "addr": "176.57.134.30",
-    "port": 28600
-  },
-  {
-    "name": "DevQA - EU #04",
-    "addr": "176.57.134.62",
-    "port": 28000,
-    "removed": 1798004683
+    "port": 28600,
+    "removed": 1798610143
   },
   {
     "name": "QA Testing - EU #17",
@@ -178,15 +173,10 @@
     "port": 28400
   },
   {
-    "name": "DevQA - EU #01",
-    "addr": "176.57.169.108",
-    "port": 28600,
-    "removed": 1798004683
-  },
-  {
     "name": "HLL Official - Europe #02",
     "addr": "176.57.169.108",
-    "port": 28700
+    "port": 28700,
+    "removed": 1798610143
   },
   {
     "name": "Hermanos de sangre -HDS- (ESP)",
