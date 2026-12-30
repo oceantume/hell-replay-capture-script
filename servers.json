@@ -644,8 +644,7 @@
   {
     "name": "HLL Official - US East #02",
     "addr": "45.137.247.5",
-    "port": 28000,
-    "removed": 1798555899
+    "port": 28000
   },
   {
     "name": "HLL Playtest Server - US #01",
@@ -655,8 +654,7 @@
   {
     "name": "HLL Official - US East #03",
     "addr": "45.137.247.5",
-    "port": 28600,
-    "removed": 1798555899
+    "port": 28600
   },
   {
     "name": "Polski/Polish Server Grom | Hell Let Loose | PL/ENG",
@@ -1048,7 +1046,8 @@
   {
     "name": "彡 MIB 彡 TOCA DA ONÇA // TERRA SEM LEI",
     "addr": "89.39.161.131",
-    "port": 7817
+    "port": 7817,
+    "removed": 1798639199
   },
   {
     "name": "[CAV] CAVEIRAS BRASIL #4 | https://cavhll.com.br",
