@@ -104,6 +104,11 @@
   {
     "name": "Hell let loose (US East) Server by g-portal.com",
     "addr": "144.126.153.213",
+    "port": 28200
+  },
+  {
+    "name": "Hell let loose (US East) Server by g-portal.com",
+    "addr": "144.126.153.213",
     "port": 28400
   },
   {
@@ -118,7 +123,7 @@
     "removed": 1798586597
   },
   {
-    "name": "Hosted by GTXGaming.co.uk",
+    "name": "SOULSNIPER'S SOF | NEW PLAYERS WELCOME | DISCORD.GG/SOULSNIPER ",
     "addr": "154.16.200.252",
     "port": 8530
   },
@@ -286,8 +291,7 @@
   {
     "name": "[82AD] Band of Brothers | discord.gg/82nd",
     "addr": "185.216.144.75",
-    "port": 9620,
-    "removed": 1798726623
+    "port": 9620
   },
   {
     "name": "[RUS] EG Русский CEPBEP|Russian[LVL10+] | eghll.ru",
@@ -321,6 +325,16 @@
     "port": 7827
   },
   {
+    "name": "[FR/BE] ★ 7ème Compagnie #3 ★ discord.gg/7eCie",
+    "addr": "188.42.131.188",
+    "port": 7847
+  },
+  {
+    "name": "[FR/BE] ★ 7ème Compagnie #1 ★ discord.gg/7eCie",
+    "addr": "188.42.131.188",
+    "port": 7857
+  },
+  {
     "name": "#1 | HLL-FRONTLINE.DK | NEW PLAYERS WELCOME | DANMARK",
     "addr": "188.64.33.2",
     "port": 8530
@@ -331,7 +345,7 @@
     "port": 7787
   },
   {
-    "name": "5th Ranger Battalion | 5thrb.com | Recruiting | All Welcome",
+    "name": "5th Ranger Battalion | 5thrb.com | Recruiting",
     "addr": "192.169.86.210",
     "port": 7787
   },
@@ -362,7 +376,7 @@
     "port": 7777
   },
   {
-    "name": "[77th] Infantry Division Official Server",
+    "name": "77th Infantry Division | Active Seeding",
     "addr": "192.169.95.2",
     "port": 9620
   },
@@ -372,17 +386,17 @@
     "port": 9075
   },
   {
-    "name": "[FR/BE] ★ 7ème Compagnie #2 ★ discord.gg/7eCie",
+    "name": "★ 7ème Compagnie ★ Changement d'IP",
     "addr": "193.160.23.18",
     "port": 7777
   },
   {
-    "name": "[FR/BE] ★ 7ème Compagnie #1 ★ discord.gg/7eCie",
+    "name": "★ 7ème Compagnie ★ Changement d'IP",
     "addr": "193.160.23.19",
     "port": 7777
   },
   {
-    "name": "[FR/BE] ★ 7ème Compagnie #3 ★ discord.gg/7eCie",
+    "name": "★ 7ème Compagnie ★ Changement d'IP",
     "addr": "193.160.23.20",
     "port": 7777
   },
@@ -724,7 +738,7 @@
     "port": 7777
   },
   {
-    "name": "CN2#TT天堂Q群548651丨萌新俱乐部丨2027羊羊羊",
+    "name": "CN2#TT天堂Q群548651丨加速新加坡丨2027羊羊羊",
     "addr": "45.124.213.23",
     "port": 8530
   },
@@ -846,7 +860,7 @@
     "port": 8530
   },
   {
-    "name": "Hosted by GTXGaming.co.uk",
+    "name": "team17 | Comp Pub | NY",
     "addr": "64.20.50.186",
     "port": 9620
   },
@@ -934,7 +948,8 @@
   {
     "name": "team17 | Comp Pub | NY",
     "addr": "64.31.58.60",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798759391
   },
   {
     "name": "Chimera | Us West | Comp and Training | discord.gg/CHMA",
@@ -994,12 +1009,14 @@
   {
     "name": "Hosted by GTXGaming.co.uk",
     "addr": "69.169.96.18",
-    "port": 8530
+    "port": 8530,
+    "removed": 1798759391
   },
   {
     "name": "The Old Breed [TOB] | Recruiting All | http://gg.tobclan.com/",
     "addr": "69.169.96.18",
-    "port": 9620
+    "port": 9620,
+    "removed": 1798759391
   },
   {
     "name": "BAE TestCenter",
@@ -1112,7 +1129,8 @@
   {
     "name": "HLL Official - Asia #04",
     "addr": "83.223.197.89",
-    "port": 28200
+    "port": 28200,
+    "removed": 1798759391
   },
   {
     "name": "HLL Official - Asia #03",
@@ -1142,8 +1160,7 @@
   {
     "name": "[TAW] EU SERVER | CASUAL SERVER | DISCORD.GG/TAWHLL",
     "addr": "85.208.197.66",
-    "port": 7817,
-    "removed": 1798726623
+    "port": 7817
   },
   {
     "name": "Another Qonzer.com server is born!",
@@ -1181,9 +1198,19 @@
     "port": 7777
   },
   {
+    "name": "[FR/BE] ★ 7ème Compagnie #2 ★ discord.gg/7eCie",
+    "addr": "88.211.219.177",
+    "port": 7797
+  },
+  {
     "name": "{serverName}",
     "addr": "89.117.72.86",
     "port": 28600
+  },
+  {
+    "name": "亗 NDN Brasil - ndnbrasil.com.br",
+    "addr": "89.39.161.102",
+    "port": 29900
   },
   {
     "name": "Eventos Ronin Brasil ★ CAMPEÓN DE LATAM ★ COMPETITIVO ★",
@@ -1278,7 +1305,8 @@
   {
     "name": "亗 NDN Brasil - www.natadanata.com.br",
     "addr": "89.39.161.89",
-    "port": 7837
+    "port": 7837,
+    "removed": 1798759391
   },
   {
     "name": "HLL Official - South America #03",
@@ -1291,6 +1319,11 @@
     "port": 28400
   },
   {
+    "name": "5th Ranger Battalion | 5thrb.com | Recruiting | All Welcome",
+    "addr": "92.118.18.72",
+    "port": 7797
+  },
+  {
     "name": "End of Existence | VoidExistence.com",
     "addr": "92.118.18.88",
     "port": 7797
@@ -1299,6 +1332,16 @@
     "name": "[L9] The Loyal Nine | L9Clan.com/discord",
     "addr": "92.118.19.140",
     "port": 7777
+  },
+  {
+    "name": "♤CtrlAlt-Defeat NA2 Veteran Server",
+    "addr": "92.118.19.206",
+    "port": 7817
+  },
+  {
+    "name": "♤CtrlAlt-Defeat NA1 New Players Welcome",
+    "addr": "92.118.19.234",
+    "port": 7807
   },
   {
     "name": "DeeVee's Practice Range",
