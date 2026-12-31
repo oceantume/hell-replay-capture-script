@@ -5,6 +5,16 @@
     "port": 7787
   },
   {
+    "name": "BigD.com.au AU#11 | Map Voting | discord.gg/bigd",
+    "addr": "103.193.80.217",
+    "port": 8530
+  },
+  {
+    "name": "BigD.com.au AU#12 | Map Voting | discord.gg/bigd",
+    "addr": "103.193.80.217",
+    "port": 9075
+  },
+  {
     "name": "BigD.com.au #AU3 | Map Voting | discord.gg/bigd",
     "addr": "103.193.80.26",
     "port": 7777
@@ -46,10 +56,19 @@
     "port": 9620
   },
   {
+    "name": "#1 EXD.gg » All Maps | Discord.exd.gg",
+    "addr": "135.125.3.26",
+    "port": 8530
+  },
+  {
+    "name": "#2 EXD.gg » New Players Welcome | Discord.exd.gg",
+    "addr": "135.125.3.26",
+    "port": 9075
+  },
+  {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | HLL",
     "addr": "135.181.165.173",
-    "port": 8982,
-    "removed": 1798696633
+    "port": 8982
   },
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | Private&E",
@@ -88,10 +107,20 @@
     "port": 28400
   },
   {
+    "name": "POWERBITS GAMETEAM HLL #4 | LOW PING | PBSGAMETEAM.COM",
+    "addr": "146.59.149.83",
+    "port": 8530
+  },
+  {
     "name": "A Qonzer Server Is Born!",
     "addr": "149.202.93.27",
     "port": 7807,
     "removed": 1798586597
+  },
+  {
+    "name": "Hosted by GTXGaming.co.uk",
+    "addr": "154.16.200.252",
+    "port": 8530
   },
   {
     "name": "CN/FJ细雨清风の无规则薯条冲突服Q1095121730",
@@ -109,9 +138,29 @@
     "port": 9075
   },
   {
+    "name": "My LOW.MS Server",
+    "addr": "159.69.226.146",
+    "port": 7777
+  },
+  {
+    "name": "Circle #4",
+    "addr": "159.69.226.153",
+    "port": 7797
+  },
+  {
+    "name": "Circle #6",
+    "addr": "159.69.226.154",
+    "port": 7807
+  },
+  {
     "name": "Pure Invasion | 24/7 Offensive | Discord.gg/pureinvasion",
     "addr": "162.220.160.106",
     "port": 8530
+  },
+  {
+    "name": "Climbers United | US WEST SERVER",
+    "addr": "172.240.229.69",
+    "port": 7807
   },
   {
     "name": "QA Testing - EU #11",
@@ -144,7 +193,7 @@
     "port": 28600
   },
   {
-    "name": "[DD] Devil Dogs Europe #2 [EVENT SERVER] | DDclan.org",
+    "name": "[DD] Devil Dogs #1 Europe | https://devildogs.uk/",
     "addr": "176.57.140.146",
     "port": 28100
   },
@@ -154,7 +203,7 @@
     "port": 28000
   },
   {
-    "name": "PL/ENG ♦ PZJR Polski Serwer #3 ♦ Votemap",
+    "name": "PL/ENG ♦ PZJR Polski Serwer #1 ♦ Meta Maps ♦ Seeding",
     "addr": "176.57.168.251",
     "port": 28100
   },
@@ -202,8 +251,7 @@
   {
     "name": "[GER] Sandkasten der 106. Panzerbrigade | discord.gg/106hll",
     "addr": "176.57.171.140",
-    "port": 28400,
-    "removed": 1798696633
+    "port": 28400
   },
   {
     "name": "CHM3 FR/ENG",
@@ -238,7 +286,8 @@
   {
     "name": "[82AD] Band of Brothers | discord.gg/82nd",
     "addr": "185.216.144.75",
-    "port": 9620
+    "port": 9620,
+    "removed": 1798726623
   },
   {
     "name": "[RUS] EG Русский CEPBEP|Russian[LVL10+] | eghll.ru",
@@ -255,6 +304,21 @@
     "addr": "185.70.107.12",
     "port": 8530,
     "removed": 1798205358
+  },
+  {
+    "name": "Circle #1",
+    "addr": "188.42.131.188",
+    "port": 7777
+  },
+  {
+    "name": "Circle #2",
+    "addr": "188.42.131.188",
+    "port": 7817
+  },
+  {
+    "name": "Circle #5",
+    "addr": "188.42.131.188",
+    "port": 7827
   },
   {
     "name": "#1 | HLL-FRONTLINE.DK | NEW PLAYERS WELCOME | DANMARK",
@@ -279,7 +343,8 @@
   {
     "name": "[82AD] Band of Brothers | discord.gg/82nd",
     "addr": "192.169.90.203",
-    "port": 7847
+    "port": 7847,
+    "removed": 1798726623
   },
   {
     "name": "[82AD] Band of Brothers | #2 | discord.gg/82nd",
@@ -347,9 +412,14 @@
     "port": 9075
   },
   {
-    "name": "this is not a new server - west",
+    "name": "Glow's West · COMPETITIVE · discord.gg/glows",
     "addr": "203.10.96.194",
     "port": 8888
+  },
+  {
+    "name": "Glow's Blueberry Dreams · CASUAL · discord.gg/glows",
+    "addr": "203.10.96.194",
+    "port": 8898
   },
   {
     "name": "CN「CZS」超质数中队训练服",
@@ -384,7 +454,8 @@
   {
     "name": "#4 EXD.gg » Events | Discord.exd.gg",
     "addr": "208.115.203.20",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "WTH Training Server",
@@ -394,13 +465,8 @@
   {
     "name": "[DD] Devil Dogs Europe #1 | DDclan.org",
     "addr": "208.115.206.37",
-    "port": 7777
-  },
-  {
-    "name": "Polski Serwer | PL ※ ENG | DGM | Polski/Polish Server | New P",
-    "addr": "208.115.206.38",
-    "port": 7787,
-    "removed": 1798119517
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "POWERBITS GAMETEAM EXPERIMENTAL",
@@ -435,7 +501,8 @@
   {
     "name": "! ! !GERMAN BATTLEGROUND #2 | LOW PING | GBG-HLL.COM | GER ENG ",
     "addr": "208.115.226.4",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "[GER] Fliesentisch-Veteranen Event | BFTB |",
@@ -496,7 +563,8 @@
   {
     "name": "! ! !GERMAN BATTLEGROUND #1 | LOW PING | GBG-HLL.COM | GER ENG",
     "addr": "38.129.4.50",
-    "port": 7807
+    "port": 7807,
+    "removed": 1798726623
   },
   {
     "name": "DK/ENG - HLL Danmark.dk [DKB] - All new players welcome!",
@@ -504,7 +572,7 @@
     "port": 7797
   },
   {
-    "name": "CN#TT天堂Q群548651丨萌新俱乐部丨进群新手补偿",
+    "name": "CN#TT天堂Q群548651丨萌新俱乐部丨新年喜气洋洋",
     "addr": "40.27.40.13",
     "port": 7777
   },
@@ -581,7 +649,8 @@
   {
     "name": "Glow's Central · OFFENSIVE · discord.gg/glows",
     "addr": "40.27.41.6",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "EASY Company | New Players Welcome | DISCORD.GG/EASYCOMPANY | Q",
@@ -591,7 +660,8 @@
   {
     "name": "Pure Invasion | 24/7 Offensive | Discord.gg/pureinvasion",
     "addr": "40.27.44.12",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "I Love Playing Apex",
@@ -606,22 +676,26 @@
   {
     "name": "Glow's Blueberry Dreams · CASUAL · discord.gg/glows",
     "addr": "40.27.44.8",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "Glow's West · COMPETITIVE · discord.gg/glows",
     "addr": "40.27.44.9",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "△ The Motor Pool #1 | New Player Friendly",
     "addr": "40.27.45.12",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "Glow's East · COMPETITIVE · discord.gg/glows",
     "addr": "40.27.45.13",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "RGN #5 -DC- Powered by QONZER | discord.gg/RadicalGaming",
@@ -641,7 +715,8 @@
   {
     "name": "Glow's Battlegrounds :: Event East :: discord.gg/glows",
     "addr": "40.27.45.16",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798726623
   },
   {
     "name": "SOULSNIPER'S SOF | NEW PLAYERS WELCOME | DISCORD.GG/SOULSNIPER",
@@ -649,9 +724,15 @@
     "port": 7777
   },
   {
+    "name": "CN2#TT天堂Q群548651丨萌新俱乐部丨2027羊羊羊",
+    "addr": "45.124.213.23",
+    "port": 8530
+  },
+  {
     "name": "HLL Official - US West #02",
     "addr": "45.137.246.13",
-    "port": 28400
+    "port": 28400,
+    "removed": 1798726623
   },
   {
     "name": "HLL Official - US West #01",
@@ -906,7 +987,7 @@
     "port": 9075
   },
   {
-    "name": "Hosted by GTXGaming.co.uk",
+    "name": "Glow's East · COMPETITIVE · discord.gg/glows",
     "addr": "69.169.96.18",
     "port": 10165
   },
@@ -937,6 +1018,16 @@
     "removed": 1798696633
   },
   {
+    "name": "[CAV] CAVEIRAS BRASIL #1 | https://cavhll.com.br",
+    "addr": "78.111.102.104",
+    "port": 28900
+  },
+  {
+    "name": "[CAV] CAVEIRAS BRASIL #2 | https://cavhll.com.br",
+    "addr": "78.111.102.104",
+    "port": 29000
+  },
+  {
     "name": "[LATAM] - EL PATIO DE LA D.C. / DELTA CORPS - ESTAMOS RECLUTAND",
     "addr": "78.111.102.94",
     "port": 7787
@@ -954,17 +1045,24 @@
   {
     "name": "[LATAM/ESP] Legión Cóndor | S.A. | discord.gg/legion-condor",
     "addr": "78.111.102.94",
-    "port": 7837
+    "port": 7837,
+    "removed": 1798726623
   },
   {
     "name": "[CAV] CAVEIRAS BRASIL #2 | https://cavhll.com.br |",
     "addr": "78.111.102.94",
-    "port": 7867
+    "port": 7867,
+    "removed": 1798726623
   },
   {
     "name": "Marram.com.br - Brasil - 10 dias de vip para quem semear",
     "addr": "78.111.102.94",
     "port": 7877
+  },
+  {
+    "name": "Glow's Central · OFFENSIVE · discord.gg/glows",
+    "addr": "78.142.218.161",
+    "port": 8530
   },
   {
     "name": "CGT Server - PL/ENG NEW MODE CONQUEST ONLY, 3 day VIP for SEED",
@@ -1044,7 +1142,8 @@
   {
     "name": "[TAW] EU SERVER | CASUAL SERVER | DISCORD.GG/TAWHLL",
     "addr": "85.208.197.66",
-    "port": 7817
+    "port": 7817,
+    "removed": 1798726623
   },
   {
     "name": "Another Qonzer.com server is born!",
@@ -1099,7 +1198,8 @@
   {
     "name": "[CAV] CAVEIRAS BRASIL #1 | https://cavhll.com.br",
     "addr": "89.39.161.131",
-    "port": 7807
+    "port": 7807,
+    "removed": 1798726623
   },
   {
     "name": "彡 MIB 彡 TOCA DA ONÇA // TERRA SEM LEI",
@@ -1110,7 +1210,8 @@
   {
     "name": "[CAV] CAVEIRAS BRASIL #4 | https://cavhll.com.br",
     "addr": "89.39.161.131",
-    "port": 7827
+    "port": 7827,
+    "removed": 1798726623
   },
   {
     "name": "RGN #7 -Brazil- Powered by QONZER | discord.gg/RadicalGaming",
@@ -1120,7 +1221,8 @@
   {
     "name": "[CAV] CAVEIRAS BRASIL #5 | Treinos | Eventos | discord.gg/cavei",
     "addr": "89.39.161.244",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798726623
   },
   {
     "name": "«MVP» BRASIL",
@@ -1141,6 +1243,11 @@
     "name": "[LATAM] Hagamos Garris ★ RONIN CAMPEÓN LATAM ★ RECLUTANDO",
     "addr": "89.39.161.244",
     "port": 7887
+  },
+  {
+    "name": "[CAV] CAVEIRAS BRASIL TREINOS | https://cavhll.com.br",
+    "addr": "89.39.161.42",
+    "port": 29300
   },
   {
     "name": "[LATAM/ESP] Cruz de Hierro",
@@ -1244,7 +1351,7 @@
     "port": 7777
   },
   {
-    "name": "PL/ENG ♦ PZJR Polski Serwer #1 ♦ Meta Maps ♦ VIP For seed",
+    "name": "PZJR Polski Serwer #0 Dodaj nowy #1 do Ulubionych",
     "addr": "95.135.1.12",
     "port": 7777
   },
@@ -1261,17 +1368,20 @@
   {
     "name": "#1 EXD.gg » All Maps | Discord.exd.gg",
     "addr": "95.135.1.27",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "#2 EXD.gg » New Players Welcome | Discord.exd.gg",
     "addr": "95.135.1.28",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "#3 EXD.gg » Offensive Only | Discord.exd.gg",
     "addr": "95.135.1.29",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798726623
   },
   {
     "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
