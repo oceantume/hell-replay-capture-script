@@ -22,7 +22,13 @@
   {
     "name": "Chimera | Australia | discord.gg/CHMA",
     "addr": "103.193.81.65",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798696633
+  },
+  {
+    "name": "Chimera | Australia | discord.gg/CHMA",
+    "addr": "103.62.51.219",
+    "port": 8898
   },
   {
     "name": "[AUT|GER] All Cats Are Beauties #ACAB#CAT | Discord.gg/hll-cats",
@@ -42,7 +48,8 @@
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | HLL",
     "addr": "135.181.165.173",
-    "port": 8982
+    "port": 8982,
+    "removed": 1798696633
   },
   {
     "name": "[fll.fi] Finns Let Loose | FIN/ENG | discord.gg/FLL | Private&E",
@@ -102,6 +109,11 @@
     "port": 9075
   },
   {
+    "name": "Pure Invasion | 24/7 Offensive | Discord.gg/pureinvasion",
+    "addr": "162.220.160.106",
+    "port": 8530
+  },
+  {
     "name": "QA Testing - EU #11",
     "addr": "176.57.134.30",
     "port": 28100
@@ -119,8 +131,7 @@
   {
     "name": "HLL Official - Europe #01",
     "addr": "176.57.134.30",
-    "port": 28600,
-    "removed": 1798610143
+    "port": 28600
   },
   {
     "name": "QA Testing - EU #17",
@@ -175,8 +186,7 @@
   {
     "name": "HLL Official - Europe #02",
     "addr": "176.57.169.108",
-    "port": 28700,
-    "removed": 1798610143
+    "port": 28700
   },
   {
     "name": "Hermanos de sangre -HDS- (ESP)",
@@ -192,7 +202,8 @@
   {
     "name": "[GER] Sandkasten der 106. Panzerbrigade | discord.gg/106hll",
     "addr": "176.57.171.140",
-    "port": 28400
+    "port": 28400,
+    "removed": 1798696633
   },
   {
     "name": "CHM3 FR/ENG",
@@ -223,6 +234,11 @@
     "name": "daddydave",
     "addr": "185.216.144.75",
     "port": 9075
+  },
+  {
+    "name": "[82AD] Band of Brothers | discord.gg/82nd",
+    "addr": "185.216.144.75",
+    "port": 9620
   },
   {
     "name": "[RUS] EG Русский CEPBEP|Russian[LVL10+] | eghll.ru",
@@ -316,6 +332,11 @@
     "port": 8530
   },
   {
+    "name": "EASY Company | NA EAST | DISCORD.GG/EASYCOMPANY | GPortal",
+    "addr": "194.140.197.44",
+    "port": 32800
+  },
+  {
     "name": "Q's Qonzer.com | Event Server | Italy",
     "addr": "194.180.207.89",
     "port": 7777
@@ -324,6 +345,11 @@
     "name": "[13SNC]'s Daycare Services",
     "addr": "198.244.177.7",
     "port": 9075
+  },
+  {
+    "name": "this is not a new server - west",
+    "addr": "203.10.96.194",
+    "port": 8888
   },
   {
     "name": "CN「CZS」超质数中队训练服",
@@ -422,7 +448,7 @@
     "port": 7807
   },
   {
-    "name": "The Old Breed [TOB] | Recruiting All | http://gg.tobclan.com/",
+    "name": "Qonzer F'd us",
     "addr": "208.115.246.162",
     "port": 7777
   },
@@ -454,7 +480,8 @@
   {
     "name": "The Collective │ GER/ENG NewPlayersWelcome│Discord.gg/CLTV",
     "addr": "208.115.251.116",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798696633
   },
   {
     "name": "[GER] Omen Match Server #1",
@@ -539,8 +566,7 @@
   {
     "name": "[L9] The Loyal Nine |#1| L9Clan.com/discord",
     "addr": "40.27.41.16",
-    "port": 7777,
-    "removed": 1798555899
+    "port": 7777
   },
   {
     "name": "Blue",
@@ -734,10 +760,14 @@
     "port": 7787
   },
   {
-    "name": "[LATAM/ESP] Clan PK | Reclutando | VIP PRIMEROS 40 POR SEED.",
+    "name": "Wyoming Rangers | Washington DC",
     "addr": "64.20.50.186",
-    "port": 8530,
-    "removed": 1798289262
+    "port": 8530
+  },
+  {
+    "name": "Hosted by GTXGaming.co.uk",
+    "addr": "64.20.50.186",
+    "port": 9620
   },
   {
     "name": "hll Server",
@@ -777,7 +807,8 @@
   {
     "name": "Wyoming Rangers | Miami",
     "addr": "64.31.31.124",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798696633
   },
   {
     "name": "Chimera | Japan | discord.gg/CHMA",
@@ -855,6 +886,11 @@
     "port": 9075
   },
   {
+    "name": "Hosted by GTXGaming.co.uk",
+    "addr": "66.45.245.226",
+    "port": 8530
+  },
+  {
     "name": "[13SNC]'s Rejects US East",
     "addr": "67.217.48.14",
     "port": 8530
@@ -870,6 +906,21 @@
     "port": 9075
   },
   {
+    "name": "Hosted by GTXGaming.co.uk",
+    "addr": "69.169.96.18",
+    "port": 10165
+  },
+  {
+    "name": "Hosted by GTXGaming.co.uk",
+    "addr": "69.169.96.18",
+    "port": 8530
+  },
+  {
+    "name": "The Old Breed [TOB] | Recruiting All | http://gg.tobclan.com/",
+    "addr": "69.169.96.18",
+    "port": 9620
+  },
+  {
     "name": "BAE TestCenter",
     "addr": "74.63.225.18",
     "port": 7777
@@ -882,7 +933,8 @@
   {
     "name": "Wyoming Rangers | Chicago",
     "addr": "74.63.231.2",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798696633
   },
   {
     "name": "[LATAM] - EL PATIO DE LA D.C. / DELTA CORPS - ESTAMOS RECLUTAND",
@@ -910,7 +962,7 @@
     "port": 7867
   },
   {
-    "name": "Marram - Brasil - UltraIA.dev",
+    "name": "Marram.com.br - Brasil - 10 dias de vip para quem semear",
     "addr": "78.111.102.94",
     "port": 7877
   },
@@ -933,6 +985,11 @@
     "name": "[GER] RubberDucks Ententeich | Streamerfreundlich",
     "addr": "78.46.101.16",
     "port": 8530
+  },
+  {
+    "name": "The Collective │ GER/ENG │ Discord.gg/CLTV",
+    "addr": "78.46.101.16",
+    "port": 9075
   },
   {
     "name": "TOMO 24/7 JUNO BEACH",
@@ -1130,6 +1187,11 @@
     "name": "End of Existence | VoidExistence.com",
     "addr": "92.118.18.88",
     "port": 7797
+  },
+  {
+    "name": "[L9] The Loyal Nine | L9Clan.com/discord",
+    "addr": "92.118.19.140",
+    "port": 7777
   },
   {
     "name": "DeeVee's Practice Range",
