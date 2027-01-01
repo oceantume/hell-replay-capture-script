@@ -125,7 +125,8 @@
   {
     "name": "SOULSNIPER'S SOF | NEW PLAYERS WELCOME | DISCORD.GG/SOULSNIPER ",
     "addr": "154.16.200.252",
-    "port": 8530
+    "port": 8530,
+    "removed": 1798784727
   },
   {
     "name": "CN/FJ细雨清风の无规则薯条冲突服Q1095121730",
@@ -264,6 +265,11 @@
     "port": 28000
   },
   {
+    "name": "TEST007",
+    "addr": "176.57.174.211",
+    "port": 28200
+  },
+  {
     "name": "[GER] Das Bollwerk! ✠TTV✠ - Anfängerfreundlich",
     "addr": "176.57.181.105",
     "port": 28200
@@ -386,17 +392,17 @@
     "port": 9075
   },
   {
-    "name": "★ 7ème Compagnie ★ Changement d'IP",
+    "name": "7ème Compagnie - Changement de serv - Remettez en FAV'",
     "addr": "193.160.23.18",
     "port": 7777
   },
   {
-    "name": "★ 7ème Compagnie ★ Changement d'IP",
+    "name": "7ème Compagnie - Changement de serv - Remettez en FAV'",
     "addr": "193.160.23.19",
     "port": 7777
   },
   {
-    "name": "★ 7ème Compagnie ★ Changement d'IP",
+    "name": "7ème Compagnie - Changement de serv - Remettez en FAV'",
     "addr": "193.160.23.20",
     "port": 7777
   },
@@ -877,12 +883,14 @@
   {
     "name": "=7Cav= HLL Training Server 1 | Powered by Qonzer",
     "addr": "64.31.2.20",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798784727
   },
   {
     "name": "=7Cav= Tactical Realism | US East | Discord.gg/7Cav | Qonzer",
     "addr": "64.31.2.22",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798784727
   },
   {
     "name": "[TAW] THE ART OF WARFARE | US East | DISCORD.GG/TAWHLL",
@@ -982,7 +990,7 @@
     "port": 9075
   },
   {
-    "name": "Hosted by GTXGaming.co.uk",
+    "name": "=7Cav= Tactical Realism | US East | Discord.gg/7Cav",
     "addr": "66.45.245.226",
     "port": 8530
   },
@@ -1074,7 +1082,8 @@
   {
     "name": "Marram.com.br - Brasil - 10 dias de vip para quem semear",
     "addr": "78.111.102.94",
-    "port": 7877
+    "port": 7877,
+    "removed": 1798784727
   },
   {
     "name": "Glow's Central · OFFENSIVE · discord.gg/glows",
@@ -1277,6 +1286,11 @@
     "port": 29300
   },
   {
+    "name": "Marram.com.br - Brasil - Vip para todos que ajudarem a semear",
+    "addr": "89.39.161.83",
+    "port": 28100
+  },
+  {
     "name": "[LATAM/ESP] Cruz de Hierro",
     "addr": "89.39.161.89",
     "port": 7777,
@@ -1356,7 +1370,8 @@
   {
     "name": "(DSM) ~ Don't Shoot the Medic's US West Server-New Players Welc",
     "addr": "94.250.218.33",
-    "port": 28200
+    "port": 28200,
+    "removed": 1798784727
   },
   {
     "name": "⑥︱ THE CIRCLE #6︱WARFARE",
