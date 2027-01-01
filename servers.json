@@ -2,7 +2,8 @@
   {
     "name": "BigD.com.au AU#2 | Map Voting | discord.gg/bigd",
     "addr": "103.193.80.145",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798846012
   },
   {
     "name": "BigD.com.au AU#11 | Map Voting | discord.gg/bigd",
@@ -17,12 +18,14 @@
   {
     "name": "BigD.com.au #AU3 | Map Voting | discord.gg/bigd",
     "addr": "103.193.80.26",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798846012
   },
   {
     "name": "BigD.com.au AU#1 | Map Voting | discord.gg/bigd",
     "addr": "103.193.80.26",
-    "port": 7807
+    "port": 7807,
+    "removed": 1798846012
   },
   {
     "name": "NEW GARRYBUSTERS | WARFARE | META MAPS | discord.gg/newgbi",
@@ -271,7 +274,7 @@
     "port": 28000
   },
   {
-    "name": "TEST007",
+    "name": "work camp for gaining experience",
     "addr": "176.57.174.211",
     "port": 28200
   },
@@ -418,7 +421,7 @@
     "port": 8530
   },
   {
-    "name": "EASY Company | NA EAST | DISCORD.GG/EASYCOMPANY | GPortal",
+    "name": "EASY Company | NA EAST | DISCORD.GG/EASYCOMPANY | GPORTAL",
     "addr": "194.140.197.44",
     "port": 32800
   },
@@ -716,7 +719,8 @@
   {
     "name": "Glow's East · COMPETITIVE · discord.gg/glows",
     "addr": "40.27.45.13",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798846012
   },
   {
     "name": "RGN #5 -DC- Powered by QONZER | discord.gg/RadicalGaming",
@@ -733,7 +737,8 @@
   {
     "name": "[SiR] Gaming - All Skirmish, All the Time!",
     "addr": "40.27.45.16",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798846012
   },
   {
     "name": "Glow's Battlegrounds :: Event East :: discord.gg/glows",
@@ -1016,7 +1021,7 @@
     "port": 10165
   },
   {
-    "name": "Hosted by GTXGaming.co.uk",
+    "name": "Bob The Builder OFFICIAL XP FARM | Fast Loadouts discord.gg/btb",
     "addr": "69.169.96.18",
     "port": 8530
   },
@@ -1101,7 +1106,7 @@
     "port": 10710
   },
   {
-    "name": "WAR - Events",
+    "name": "WAR - Public Warfare",
     "addr": "78.46.101.16",
     "port": 11255
   },
@@ -1291,9 +1296,15 @@
     "port": 29300
   },
   {
+    "name": "MARRAM.COM.BR - BRASIL - Vip de 10 dias para os que ajudarem a ",
+    "addr": "89.39.161.48",
+    "port": 28700
+  },
+  {
     "name": "Marram.com.br - Brasil - Vip para todos que ajudarem a semear",
     "addr": "89.39.161.83",
-    "port": 28100
+    "port": 28100,
+    "removed": 1798846012
   },
   {
     "name": "[LATAM/ESP] Cruz de Hierro",
@@ -1348,17 +1359,22 @@
     "port": 7797
   },
   {
+    "name": "[SiR] Gaming - All Skirmish, All the Time!",
+    "addr": "92.118.18.94",
+    "port": 7797
+  },
+  {
     "name": "[L9] The Loyal Nine | L9Clan.com/discord",
     "addr": "92.118.19.140",
     "port": 7777
   },
   {
-    "name": "♤CtrlAlt-Defeat NA2 Veteran Server",
+    "name": "♤CtrlAlt-Defeat NA4 Veteran Server",
     "addr": "92.118.19.206",
     "port": 7817
   },
   {
-    "name": "♤CtrlAlt-Defeat NA1 New Players Welcome",
+    "name": "♤CtrlAlt-Defeat NA3 New Players Welcome",
     "addr": "92.118.19.234",
     "port": 7807
   },
