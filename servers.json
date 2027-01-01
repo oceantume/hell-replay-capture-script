@@ -27,7 +27,8 @@
   {
     "name": "NEW GARRYBUSTERS | WARFARE | META MAPS | discord.gg/newgbi",
     "addr": "103.193.80.97",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798816607
   },
   {
     "name": "Chimera | Australia | discord.gg/CHMA",
@@ -144,17 +145,22 @@
     "port": 9075
   },
   {
-    "name": "My LOW.MS Server",
+    "name": "! ! !GERMAN BATTLEGROUND #1 | LOW PING | GBG-HLL.COM | GER ENG",
     "addr": "159.69.226.146",
     "port": 7777
   },
   {
-    "name": "Circle #4",
+    "name": "Circle #3",
+    "addr": "159.69.226.146",
+    "port": 7787
+  },
+  {
+    "name": "④︱THE CIRCLE #4︱EVENTS",
     "addr": "159.69.226.153",
     "port": 7797
   },
   {
-    "name": "Circle #6",
+    "name": "⑥︱ THE CIRCLE #6︱WARFARE",
     "addr": "159.69.226.154",
     "port": 7807
   },
@@ -310,23 +316,17 @@
     "port": 11255
   },
   {
-    "name": "[FD] - Public Server | [RUS]",
-    "addr": "185.70.107.12",
-    "port": 8530,
-    "removed": 1798205358
-  },
-  {
-    "name": "Circle #1",
+    "name": "①︱THE CIRCLE #1︱EVENTS JUNIORS",
     "addr": "188.42.131.188",
     "port": 7777
   },
   {
-    "name": "Circle #2",
+    "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
     "addr": "188.42.131.188",
     "port": 7817
   },
   {
-    "name": "Circle #5",
+    "name": "⑤︱THE CIRCLE #5︱OFFENSIVE︱NEW PLAYERS WELCOME",
     "addr": "188.42.131.188",
     "port": 7827
   },
@@ -353,7 +353,8 @@
   {
     "name": "5th Ranger Battalion | 5thrb.com | Recruiting",
     "addr": "192.169.86.210",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798816607
   },
   {
     "name": "GREYHOUND NIGHT - GREEN | https://discord.gg/greyhounds",
@@ -511,7 +512,8 @@
   {
     "name": "OKT︱Event︱#Qonzer",
     "addr": "208.115.226.2",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798816607
   },
   {
     "name": "[GER] 106. Panzerbrigade | Wir rekrutieren! | discord.gg/106hll",
@@ -714,18 +716,19 @@
   {
     "name": "Glow's East · COMPETITIVE · discord.gg/glows",
     "addr": "40.27.45.13",
-    "port": 7777,
-    "removed": 1798726623
+    "port": 7777
   },
   {
     "name": "RGN #5 -DC- Powered by QONZER | discord.gg/RadicalGaming",
     "addr": "40.27.45.13",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798816607
   },
   {
     "name": "Pathfinders | Event Server",
     "addr": "40.27.45.15",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798816607
   },
   {
     "name": "[SiR] Gaming - All Skirmish, All the Time!",
@@ -751,8 +754,7 @@
   {
     "name": "HLL Official - US West #02",
     "addr": "45.137.246.13",
-    "port": 28400,
-    "removed": 1798726623
+    "port": 28400
   },
   {
     "name": "HLL Official - US West #01",
@@ -883,14 +885,12 @@
   {
     "name": "=7Cav= HLL Training Server 1 | Powered by Qonzer",
     "addr": "64.31.2.20",
-    "port": 7787,
-    "removed": 1798784727
+    "port": 7787
   },
   {
     "name": "=7Cav= Tactical Realism | US East | Discord.gg/7Cav | Qonzer",
     "addr": "64.31.2.22",
-    "port": 7787,
-    "removed": 1798784727
+    "port": 7787
   },
   {
     "name": "[TAW] THE ART OF WARFARE | US East | DISCORD.GG/TAWHLL",
@@ -936,7 +936,8 @@
   {
     "name": "#4 [ESP] - DIV33 Oficial - Español / Spanish - www.div33.es",
     "addr": "64.31.4.171",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798816607
   },
   {
     "name": "[LATAM/MX/CO/AR/CL] [ESP] | Guerra Total | VIP Gratis",
@@ -1017,8 +1018,7 @@
   {
     "name": "Hosted by GTXGaming.co.uk",
     "addr": "69.169.96.18",
-    "port": 8530,
-    "removed": 1798759391
+    "port": 8530
   },
   {
     "name": "The Old Breed [TOB] | Recruiting All | http://gg.tobclan.com/",
@@ -1138,8 +1138,7 @@
   {
     "name": "HLL Official - Asia #04",
     "addr": "83.223.197.89",
-    "port": 28200,
-    "removed": 1798759391
+    "port": 28200
   },
   {
     "name": "HLL Official - Asia #03",
@@ -1212,6 +1211,11 @@
     "port": 7797
   },
   {
+    "name": "[GER/ENG] [OKT1] OKTOGON | Sektor 8",
+    "addr": "88.211.219.177",
+    "port": 7817
+  },
+  {
     "name": "{serverName}",
     "addr": "89.117.72.86",
     "port": 28600
@@ -1229,7 +1233,8 @@
   {
     "name": "王 360 Eventos | Boot Camp Server",
     "addr": "89.39.161.131",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798816607
   },
   {
     "name": "[CAV] CAVEIRAS BRASIL #1 | https://cavhll.com.br",
@@ -1381,7 +1386,8 @@
   {
     "name": "①︱THE CIRCLE #1︱EVENTS JUNIORS",
     "addr": "95.135.0.15",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798816607
   },
   {
     "name": "#1 [ESP] - Comu Hispana - Allies vs Axis - discord.comunidadhll",
@@ -1444,17 +1450,20 @@
   {
     "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
     "addr": "95.135.1.33",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798816607
   },
   {
     "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+",
     "addr": "95.135.1.35",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798816607
   },
   {
     "name": "④︱THE CIRCLE #4︱EVENTS",
     "addr": "95.135.1.37",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798816607
   },
   {
     "name": "RGN #4 -Frankfurt- Powered by QONZER | discord.gg/RadicalGaming",
