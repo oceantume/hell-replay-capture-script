@@ -147,7 +147,7 @@
     "port": 9075
   },
   {
-    "name": "! ! !GERMAN BATTLEGROUND #1 | LOW PING | GBG-HLL.COM | GER ENG",
+    "name": "! ! !GERMAN BATTLEGROUND #2 | LOW PING | GBG-HLL.COM | GER ENG",
     "addr": "159.69.226.146",
     "port": 7777
   },
@@ -350,7 +350,8 @@
   {
     "name": "SOULSNIPER'S EVENT AND TESTING SERVER",
     "addr": "192.169.86.108",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798896391
   },
   {
     "name": "5th Ranger Battalion | 5thrb.com | Recruiting",
@@ -475,6 +476,11 @@
     "port": 8888
   },
   {
+    "name": "Glow's East · COMPETITIVE · discord.gg/glows",
+    "addr": "205.209.105.114",
+    "port": 10165
+  },
+  {
     "name": "#4 EXD.gg » Events | Discord.exd.gg",
     "addr": "208.115.203.20",
     "port": 7777,
@@ -546,7 +552,8 @@
   {
     "name": "[GER] OC | Organisiertes Chaos | Lvl 15+",
     "addr": "208.115.248.106",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798896391
   },
   {
     "name": "SLB #1",
@@ -736,8 +743,7 @@
   {
     "name": "[SiR] Gaming - All Skirmish, All the Time!",
     "addr": "40.27.45.16",
-    "port": 7777,
-    "removed": 1798846012
+    "port": 7777
   },
   {
     "name": "Glow's Battlegrounds :: Event East :: discord.gg/glows",
@@ -748,7 +754,8 @@
   {
     "name": "SOULSNIPER'S SOF | NEW PLAYERS WELCOME | DISCORD.GG/SOULSNIPER",
     "addr": "40.27.45.61",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798896391
   },
   {
     "name": "CN2#TT天堂Q群548651丨加速新加坡丨2027羊羊羊",
@@ -854,7 +861,8 @@
   {
     "name": "Bob The Builder OFFICIAL XP FARM | Fast Loadouts discord.gg/btb",
     "addr": "63.143.60.20",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798896391
   },
   {
     "name": "♤CtrlAlt-Defeat NA1 New Players Welcome",
@@ -1017,7 +1025,8 @@
   {
     "name": "Glow's East · COMPETITIVE · discord.gg/glows",
     "addr": "69.169.96.18",
-    "port": 10165
+    "port": 10165,
+    "removed": 1798896391
   },
   {
     "name": "Bob The Builder OFFICIAL XP FARM | Fast Loadouts discord.gg/btb",
@@ -1120,7 +1129,7 @@
     "port": 9075
   },
   {
-    "name": "Hosted by GTXGaming.co.uk",
+    "name": "! ! !GERMAN BATTLEGROUND #1 | LOW PING | GBG-HLL.COM | GER ENG",
     "addr": "78.46.73.242",
     "port": 8530
   },
@@ -1407,12 +1416,14 @@
   {
     "name": "⑥︱ THE CIRCLE #6︱WARFARE",
     "addr": "95.135.0.15",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798896391
   },
   {
     "name": "①︱THE CIRCLE #1︱EVENTS JUNIORS",
     "addr": "95.135.0.15",
-    "port": 7787
+    "port": 7787,
+    "removed": 1798896391
   },
   {
     "name": "#1 [ESP] - Comu Hispana - Allies vs Axis - discord.comunidadhll",
@@ -1475,7 +1486,8 @@
   {
     "name": "②︱THE CIRCLE #2︱SWEATY︱LVL 25+",
     "addr": "95.135.1.33",
-    "port": 7777
+    "port": 7777,
+    "removed": 1798896391
   },
   {
     "name": "③︱THE CIRCLE #3︱OFFENSIVE︱LVL 25+",
